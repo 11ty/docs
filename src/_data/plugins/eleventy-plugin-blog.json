@@ -1,0 +1,5 @@
+{
+	"npm": "eleventy-plugin-blog",
+	"author": "sielay",
+	"description": "Blog collections for Eleventy 3: a paginated post list, tags, categories, and a year and month archive, with drafts left out."
+}
