@@ -2,25 +2,40 @@
 eleventyNavigation:
   key: Browsersync
   parent: Watch and Serve
-excludeFromSidebar: true
 ---
 
 # Browsersync
 
-{% callout "info", "md" -%}
-Starting with Eleventy 2.0, the [Eleventy Dev Server](/docs/dev-server/) is now the default stock development server in Eleventy core. This section of documentation only applies to Eleventy 1.x and 0.x and will be removed when Eleventy 2.0 is stable. If you want to use Browsersync with Eleventy 2.0, learn how to swap [back to Browsersync](/docs/dev-server/#swap-back-to-browsersync).
-{%- endcallout %}
+## Eleventy Browsersync Plugin {% addedin "2.0.0" %}
 
-### Override Browsersync Server Options {% addedin "0.7.0" %}
+{% callout "warn", "md", "Deprecated" %}The `@11ty/eleventy-server-browsersync` plugin is deprecated. Use the default [Eleventy Dev Server](/docs/dev-server/) instead. Related: [GitHub #4462](https://github.com/11ty/buildawesome/issues/4462).{% endcallout %}
 
-Useful if you want to change or override the default Browsersync configuration. Find the Eleventy defaults in [`EleventyServe.js`](https://github.com/11ty/eleventy/blob/master/src/EleventyServe.js). Take special note that Eleventy does not use Browsersync’s watch options and trigger reloads manually after our own internal watch methods are complete. See full options list on the [Browsersync documentation](https://browsersync.io/docs/options).
+You can swap back to Browsersync using the `setServerOptions` configuration API and the [`@11ty/eleventy-server-browsersync` package](https://github.com/11ty/eleventy-server-browsersync).
+
+First, install it:
+
+```bash
+npm install @11ty/eleventy-server-browsersync
+```
+
+Then, enable it in your configuration file:
 
 {% set codeContent %}
 
 ```js
 export default function(eleventyConfig) {
-	eleventyConfig.setBrowserSyncConfig({
-		notify: true,
+	eleventyConfig.setServerOptions({
+		module: "@11ty/eleventy-server-browsersync",
+
+		// Default Browsersync options shown:
+		port: 8080,
+		open: false,
+		notify: false,
+		ui: false,
+		ghostMode: false,
+
+		// Opt-out of the Browsersync snippet
+		// snippet: false,
 	});
 };
 ```
@@ -28,19 +43,74 @@ export default function(eleventyConfig) {
 {% endset %}
 {% include "snippets/configDefinition.njk" %}
 
-### Opt-out of the Browsersync JavaScript snippet {% addedin "1.0.0" %}
+View the [full list of Browsersync options](https://browsersync.io/docs/options).
 
-New in [`browser-sync@2.27.1`](https://github.com/BrowserSync/browser-sync/issues/1882#issuecomment-867767056) {% addedin "1.0.0" %}. Opt-out of the JavaScript snippet normally injected by Browsersync. This disables Browsersync live-reloading.
+<div class="youtube-related">
+	{%- youtubeEmbed "7hER8HddlhQ", "Fallback to browsersync (Weekly №4)", "235" -%}
+</div>
+
+## Use Browsersync Directly
+
+### Command Line
+
+Run Eleventy with `--watch` and point Browsersync at your output folder:
+
+```bash
+npx @11ty/eleventy --watch
+```
+
+```bash
+npx browser-sync start --server _site --files _site
+```
+
+View the [Browsersync command line documentation](https://browsersync.io/docs/command-line).
+
+### Configuration {% addedin "4.0.0-alpha.13" %}
+
+Pass a server module directly to `setServerOptions` to use the `browser-sync` package without a plugin.
+
+```bash
+npm install browser-sync
+```
 
 {% set codeContent %}
 
 ```js
-export default function(eleventyConfig) {
-	eleventyConfig.setBrowserSyncConfig({
-		snippet: false,
+import BrowserSync from "browser-sync";
+
+export default function ($config) {
+	$config.setServerOptions({
+		module: {
+			getServer(name, dir) {
+				let bs = BrowserSync.create();
+				return {
+					serve: (port) => bs.init({
+						server: dir,
+						port,
+						open: false,
+						notify: false,
+						ui: false,
+						ghostMode: false,
+					}),
+					reload: ({ subtype } = {}) => bs.reload(subtype === "css" ? "*.css" : undefined),
+					sendError() {},
+					close: () => bs.exit(),
+				};
+			},
+		},
 	});
-};
+}
 ```
 
 {% endset %}
 {% include "snippets/configDefinition.njk" %}
+
+View the [full list of Browsersync options](https://browsersync.io/docs/options).
+
+## Older Versions of Eleventy
+
+Check out the [previous version docs](https://v2.11ty.dev/docs/server-browsersync/) to learn how to override Browsersync server options or opt-out of the Browsersync JavaScript snippet.
+
+### `setBrowserSyncConfig`
+
+`eleventyConfig.setBrowserSyncConfig` was the previous Configuration API method used in versions of Eleventy prior to v2. It was changed to be a no-op in Eleventy v2 (it has no functional purpose).

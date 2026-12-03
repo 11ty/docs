@@ -209,52 +209,6 @@ export default function(eleventyConfig) {
 
 Access to advanced `chokidar` configuration is available via the [`eleventyConfig.setChokidarConfig` method (on the Watch and Serve documentation)](/docs/watch-serve/#advanced-chokidar-configuration).
 
-## Swap back to Browsersync {% addedin "2.0.0" %}
+## Swap back to Browsersync
 
-You can swap back to Eleventy Dev Server using the `setServerOptions` configuration API and the [`@11ty/eleventy-server-browsersync` package](https://github.com/11ty/eleventy-server-browsersync).
-
-First, install it:
-
-```bash
-npm install @11ty/eleventy-server-browsersync
-```
-
-Then, enable it in your configuration file:
-
-{% set codeContent %}
-
-```js
-export default function(eleventyConfig) {
-	eleventyConfig.setServerOptions({
-		module: "@11ty/eleventy-server-browsersync",
-
-		// Default Browsersync options shown:
-		port: 8080,
-		open: false,
-		notify: false,
-		ui: false,
-		ghostMode: false,
-
-		// Opt-out of the Browsersync snippet
-		// snippet: false,
-	});
-};
-```
-
-{% endset %}
-{% include "snippets/configDefinition.njk" %}
-
-View the [full list of Browsersync options](https://browsersync.io/docs/options).
-
-<div class="youtube-related">
-	{%- youtubeEmbed "7hER8HddlhQ", "Fallback to browsersync (Weekly №4)", "235" -%}
-</div>
-
-### `setBrowserSyncConfig`
-
-`eleventyConfig.setBrowserSyncConfig` was the previous Configuration API method used in versions of Eleventy prior to v2. It was changed to be a no-op in Eleventy v2 (it has no functional purpose).
-
-<!--Check out the previous version docs to learn how to:
-
-* [Override Browsersync server options](https://v1-0-0.11ty.dev/docs/watch-serve/#override-browsersync-server-options)
-* [Opt-out of the Browsersync JavaScript snippet](https://v1-0-0.11ty.dev/docs/watch-serve/#opt-out-of-the-browsersync-javascript-snippet)-->
+Learn how to use Browsersync with Eleventy on the [Browsersync page](/docs/server-browsersync/#eleventy-browsersync-plugin).
