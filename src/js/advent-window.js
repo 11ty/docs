@@ -11,12 +11,13 @@ advent-window>advent-door .cta{position:absolute;inset-block-end:1em;inset-inlin
 advent-window>advent-door .cta a{display:flex;align-items:center;gap:.35em;font-family:var(--advent-door-font,inherit);font-weight:700;font-size:.85em;color:var(--advent-window-link)}
 advent-window>advent-door .cta a:last-child{margin-inline-start:auto;gap:.4em;padding:.5em 1em;border-radius:.4em;font-size:1em;background:var(--advent-window-accent);color:#fff;text-decoration:none}
 advent-window>advent-door .cta a:last-child::after{content:"→"}
+advent-window>advent-door .cta a:last-child :is(wa-icon,[data-icon]){color:inherit}
 advent-window>advent-door .cta a:last-child:hover{background:color-mix(in srgb,var(--advent-window-accent) 80%,#000)}
 advent-window>advent-door .cta a:focus-visible{outline:3px solid var(--advent-door-focus,#ffc94a);outline-offset:2px}
-/* Button color follows the brand in the card's subhead, darkened for 4.5:1 contrast with white text; links use the brand color itself on dark cards. */
-advent-window>advent-door:has(> small :is(wa-icon[name=build-awesome],[data-icon=build-awesome])){--advent-window-accent:#00805a;--advent-window-link:light-dark(#00805a,#00a776)}
-advent-window>advent-door:has(> small :is(wa-icon[name=font-awesome],[data-icon=font-awesome])){--advent-window-accent:#2f6fc4;--advent-window-link:light-dark(#2f6fc4,#548cd8)}
-advent-window>advent-door:has(> small :is(wa-icon[name=web-awesome],[data-icon=web-awesome])){--advent-window-accent:#c9471f;--advent-window-link:light-dark(#c9471f,#f36945)}
+/* Button color follows the door's brand, darkened for 4.5:1 contrast with white text; links use the brand color itself on dark cards. */
+advent-window>advent-door:has(> [data-brand]:is(wa-icon[name=build-awesome],[data-icon=build-awesome])){--advent-window-accent:#00805a;--advent-window-link:light-dark(#00805a,#00a776)}
+advent-window>advent-door:has(> [data-brand]:is(wa-icon[name=font-awesome],[data-icon=font-awesome])){--advent-window-accent:#2f6fc4;--advent-window-link:light-dark(#2f6fc4,#548cd8)}
+advent-window>advent-door:has(> [data-brand]:is(wa-icon[name=web-awesome],[data-icon=web-awesome])){--advent-window-accent:#c9471f;--advent-window-link:light-dark(#c9471f,#f36945)}
 advent-window>advent-door [data-icon]{height:1em;width:auto;vertical-align:-.125em;fill:currentColor}
 advent-window .brand{white-space:nowrap}
 advent-window :is(wa-icon[family=brands][name=build-awesome],[data-icon=build-awesome]){color:#00a776}
@@ -25,7 +26,7 @@ advent-window :is(wa-icon[family=brands][name=web-awesome],[data-icon=web-awesom
 advent-window>advent-door>[slot=front][data-brand]{inset:0;margin:auto;width:1em;height:1em;font-size:10em;color:#000;opacity:.12;pointer-events:none}
 `;
 
-// Wraps <advent-door> elements: fills unlocked doors from a JSON `src` and scrolls today's door into view.
+// Wraps <advent-door> elements: fills unlocked doors from a JSON `src`, puts a `[data-heading]` card before today's door and scrolls it into view.
 export class AdventWindow extends HTMLElement {
 	static tagName = "advent-window";
 
@@ -41,6 +42,15 @@ export class AdventWindow extends HTMLElement {
 
 	#timer;
 
+	constructor() {
+		super();
+		this.addEventListener("click", (e) => {
+			if (e.target.closest("[data-today]")) {
+				this.scrollToToday();
+			}
+		});
+	}
+
 	get doors() {
 		return [...this.querySelectorAll(":scope > advent-door")];
 	}
@@ -52,8 +62,40 @@ export class AdventWindow extends HTMLElement {
 
 	async connectedCallback() {
 		await customElements.whenDefined("advent-door");
+		// The heading card sits just before today's door.
+		let heading = this.querySelector(":scope > [data-heading]");
+		if (heading && this.today) {
+			this.today.before(heading);
+		}
 		this.#reveal();
 		await this.load();
+	}
+
+	// Centers today's door, then opens it once the scroll settles.
+	async scrollToToday() {
+		let door = this.today;
+		if (!door) {
+			return;
+		}
+		let left = this.#offset(door);
+		if (Math.abs(left) > 1) {
+			let smooth = !matchMedia("(prefers-reduced-motion: reduce)").matches;
+			let done = new Promise((resolve) => {
+				this.addEventListener("scrollend", resolve, { once: true });
+				// Fallback for browsers without `scrollend`.
+				setTimeout(resolve, 1000);
+			});
+			this.scrollBy({ left, behavior: smooth ? "smooth" : "instant" });
+			await done;
+		}
+		await door.toggle(true);
+	}
+
+	// Horizontal distance from the row's center to the element's center.
+	#offset(el) {
+		let view = this.getBoundingClientRect();
+		let rect = el.getBoundingClientRect();
+		return rect.left + rect.width / 2 - (view.left + view.width / 2);
 	}
 
 	disconnectedCallback() {
@@ -168,16 +210,17 @@ export class AdventWindow extends HTMLElement {
 		return fragment;
 	}
 
-	// Only scroll when today's door is cut off, so the row doesn't jump after load.
+	// Centers the heading card; without one, scrolls only when today's door is cut off so the row doesn't jump.
 	#reveal() {
-		let door = this.today;
-		if (!door) {
+		let heading = this.querySelector(":scope > [data-heading]");
+		let target = heading || this.today;
+		if (!target) {
 			return;
 		}
 		let view = this.getBoundingClientRect();
-		let rect = door.getBoundingClientRect();
-		if (rect.left < view.left || rect.right > view.right) {
-			this.scrollLeft += rect.left + rect.width / 2 - (view.left + view.width / 2);
+		let rect = target.getBoundingClientRect();
+		if (heading || rect.left < view.left || rect.right > view.right) {
+			this.scrollLeft += this.#offset(target);
 		}
 	}
 }

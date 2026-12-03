@@ -177,7 +177,7 @@ let eleventyComputed = {
 		</script>
 {%- if page.url == '/' %}
 		{# see also "eleventy-js.njk" #}
-		<link rel="stylesheet" href="/css/advent-window.css">
+		<link rel="stylesheet" href="{{ config.advent.css }}">
 		{% js %}{% include "../../../node_modules/@11ty/is-land/is-land.js" %}{% endjs %}
 		{% js "async" %}{% include "components/active-background.js" %}{% endjs %}
 		{% js "async" %}{% include "../../../node_modules/@zachleat/heading-anchors/heading-anchors.js" %}{% endjs %}
