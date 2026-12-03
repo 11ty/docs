@@ -28,6 +28,12 @@
 			},
 			"html": "<h2>Dialogs without JavaScript</h2><p>Point a button at a dialog with <code>data-dialog=\"open checkout\"</code> and <span class=\"brand\"><wa-icon family=\"brands\" name=\"web-awesome\"></wa-icon> Web Awesome</span> handles the rest. Drawers work the same way.</p><div class=\"cta\"><a href=\"https://bsky.app/profile/webawesome.com/post/3mxa3bnvfw222\"><wa-icon family=\"brands\" name=\"bluesky\" label=\"Source on Bluesky\"></wa-icon></a><a href=\"https://webawesome.com/docs/components/dialog/\"><wa-icon family=\"brands\" name=\"web-awesome\"></wa-icon>Open Sesame</a></div>",
 			"confetti": "<wa-icon family=\"brands\" name=\"web-awesome\"></wa-icon><wa-icon name=\"window-maximize\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon><wa-icon name=\"star\"></wa-icon>"
+		},
+		{
+			"day": 4,
+			"brand": "build-awesome",
+			"html": "<h2>JavaScript Front Matter</h2><p>Start a template with <code>---js</code> and every top-level variable and function becomes data for that page. Top-level <code>await</code> and dynamic imports work too, with no plugin or config required. Works in Eleventy v3.0+.</p><div class=\"cta\"><a href=\"https://bsky.app/profile/11ty.dev/post/3mtedqq5kr42x\"><wa-icon family=\"brands\" name=\"bluesky\" label=\"Source on Bluesky\"></wa-icon></a><a href=\"https://build.awesome.me/docs/data-frontmatter/#javascript-front-matter\"><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon>Run with it</a></div>",
+			"confetti": "<wa-icon family=\"brands\" name=\"js\"></wa-icon><wa-icon name=\"code\"></wa-icon><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
 		}
 	]
 }
