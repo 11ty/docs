@@ -69,4 +69,77 @@
 
 {% if page.url == "/" %}
 {% include "components/build-awesome-hero.njk" %}
+<style>
+/* Full-bleed scroller whose inline padding matches the .elv-layout content edge. */
+.home-advent {
+	--advent-door-font: Cera Round Pro, system-ui, sans-serif;
+	padding-block: 2.5em;
+	background: radial-gradient(120% 90% at 20% 0%, #cf2443, #b3122e 50%, #8f0c24);
+	padding-inline: max(1rem, (100% - var(--layout-max)) / 2 + 1rem);
+}
+.home-advent > h2 {
+	flex: 0 0 auto;
+	align-self: center;
+	max-inline-size: 5em;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	color: #fff;
+	line-height: 1.1;
+}
+</style>
+<is-land on:visible>
+<template data-island>
+	<script type="module" src="/js/advent-door.js"></script>
+	<script type="module" src="/js/advent-window.js"></script>
+</template>
+<advent-window defer-hydration class="home-advent" src="https://advent-calendar.11ty.dev/service/content.json">
+	<h2>Advent of Awesome</h2>
+	<advent-door defer-hydration day="1" unlock="2026-12-01T00:00-06:00"></advent-door>
+	<advent-door defer-hydration day="2" unlock="2026-12-02T00:00-06:00"></advent-door>
+	<advent-door defer-hydration day="3" unlock="2026-12-03T00:00-06:00"></advent-door>
+	<advent-door defer-hydration day="4" unlock="2026-12-04T00:00-06:00"></advent-door>
+	<advent-door defer-hydration day="5" unlock="2026-12-05T00:00-06:00"></advent-door>
+	<advent-door defer-hydration day="6" unlock="2026-12-06T00:00-06:00"></advent-door>
+	<advent-door defer-hydration day="7" unlock="2026-12-07T00:00-06:00"></advent-door>
+	<advent-door defer-hydration day="8" unlock="2026-12-08T00:00-06:00"></advent-door>
+	<advent-door defer-hydration day="9" unlock="2026-12-09T00:00-06:00"></advent-door>
+	<advent-door defer-hydration day="10" unlock="2026-12-10T00:00-06:00"></advent-door>
+	<advent-door defer-hydration day="11" unlock="2026-12-11T00:00-06:00"></advent-door>
+	<advent-door defer-hydration day="12" unlock="2026-12-12T00:00-06:00"></advent-door>
+	<advent-door defer-hydration day="13" unlock="2026-12-13T00:00-06:00"></advent-door>
+	<advent-door defer-hydration day="14" unlock="2026-12-14T00:00-06:00"></advent-door>
+	<advent-door defer-hydration day="15" unlock="2026-12-15T00:00-06:00"></advent-door>
+	<advent-door defer-hydration day="16" unlock="2026-12-16T00:00-06:00"></advent-door>
+	<advent-door defer-hydration day="17" unlock="2026-12-17T00:00-06:00"></advent-door>
+	<advent-door defer-hydration day="18" unlock="2026-12-18T00:00-06:00"></advent-door>
+	<advent-door defer-hydration day="19" unlock="2026-12-19T00:00-06:00"></advent-door>
+	<advent-door defer-hydration day="20" unlock="2026-12-20T00:00-06:00"></advent-door>
+	<advent-door defer-hydration day="21" unlock="2026-12-21T00:00-06:00"></advent-door>
+	<advent-door defer-hydration day="22" unlock="2026-12-22T00:00-06:00"></advent-door>
+	<advent-door defer-hydration day="23" unlock="2026-12-23T00:00-06:00"></advent-door>
+	<advent-door defer-hydration day="24" unlock="2026-12-24T00:00-06:00"></advent-door>
+	<i class="fa-brands fa-build-awesome" slot="build-awesome"></i>
+	<i class="fa-brands fa-font-awesome" slot="font-awesome"></i>
+	<i class="fa-brands fa-web-awesome" slot="web-awesome"></i>
+	<i class="fa-brands fa-bluesky" slot="bluesky"></i>
+	<i class="fa-solid fa-star" slot="star"></i>
+	<i class="fa-solid fa-snowflake" slot="snowflake"></i>
+	<i class="fa-solid fa-image" slot="image"></i>
+	<i class="fa-solid fa-wand-magic-sparkles" slot="wand-magic-sparkles"></i>
+	<i class="fa-solid fa-bell" slot="bell"></i>
+	<i class="fa-solid fa-tree" slot="tree"></i>
+	<i class="fa-solid fa-candy-cane" slot="candy-cane"></i>
+	<i class="fa-solid fa-window-maximize" slot="window-maximize"></i>
+</advent-window>
+<script>
+// Runs during parsing so the heading moves before first paint, ahead of the latest unlocked door.
+{
+	let calendar = document.currentScript.previousElementSibling;
+	let now = Date.now();
+	let today = [...calendar.querySelectorAll(":scope > advent-door")].findLast(door => new Date(door.getAttribute("unlock")) <= now);
+	today?.before(calendar.querySelector(":scope > h2"));
+}
+</script>
+</is-land>
 {% endif %}

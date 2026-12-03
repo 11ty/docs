@@ -1,0 +1,31 @@
+/* Light DOM styles, so the layout is the same before and after JavaScript loads. */
+advent-window {
+	display: flex;
+	gap: var(--advent-window-gap, 4em);
+	overflow-x: auto;
+	overflow-y: hidden;
+	scroll-snap-type: x mandatory;
+	padding-block: 1em;
+}
+advent-window > [slot] {
+	display: none;
+}
+advent-window > advent-door {
+	--advent-door-min-height: 21em;
+	flex: 0 0 var(--advent-window-door-width, min(100%, 20em));
+	scroll-snap-align: center;
+}
+advent-door:not(:defined) {
+	display: grid;
+	place-items: center;
+	box-sizing: border-box;
+	min-height: var(--advent-door-min-height, 8em);
+	padding: 1em;
+	border-radius: var(--advent-door-radius, 10px);
+	background: var(--advent-door-color, #c81d3a);
+	color: var(--advent-door-ink, #fff);
+}
+advent-door:not(:defined)::before {
+	content: "December " attr(day);
+	font-weight: 600;
+}
