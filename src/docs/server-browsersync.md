@@ -8,7 +8,7 @@ eleventyNavigation:
 
 ## Eleventy Browsersync Plugin {% addedin "2.0.0" %}
 
-{% callout "warn", "md", "Deprecated" %}The `@11ty/eleventy-server-browsersync` plugin is deprecated. Use the default [Eleventy Dev Server](/docs/dev-server/) instead. Related: [GitHub #4462](https://github.com/11ty/buildawesome/issues/4462).{% endcallout %}
+{% callout "warn", "md", "Deprecated" %}The `@11ty/eleventy-server-browsersync` plugin is deprecated. You can use `browser-sync` directly or the included [Eleventy Dev Server](/docs/dev-server/) instead. Related: [GitHub #4462](https://github.com/11ty/buildawesome/issues/4462).{% endcallout %}
 
 You can swap back to Browsersync using the `setServerOptions` configuration API and the [`@11ty/eleventy-server-browsersync` package](https://github.com/11ty/eleventy-server-browsersync).
 
