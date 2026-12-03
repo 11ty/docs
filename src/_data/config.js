@@ -11,9 +11,9 @@ export default {
 	origin: "https://build.awesome.me", // important: no trailing slash on URL
 	kickstarterUrl: "https://www.kickstarter.com/projects/fontawesome/build-awesome-pro?ref=43ttgb",
 	advent: {
-		css: adventHotlink ? `${adventOrigin}advent-scroll.css` : "/css/advent-scroll.css",
+		css: adventHotlink ? `${adventOrigin}advent-container.css` : "/css/advent-container.css",
 		door: adventHotlink ? `${adventOrigin}advent-door.js` : "/js/advent-door.js",
-		scroll: adventHotlink ? `${adventOrigin}advent-scroll.js` : "/js/advent-scroll.js",
+		container: adventHotlink ? `${adventOrigin}advent-container.js` : "/js/advent-container.js",
 	},
 	kickstarterCloseDate: new Date("2026-05-28T21:00:00Z").toISOString(),
 };

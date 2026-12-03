@@ -1,34 +1,34 @@
-// Card styles for content loaded after JavaScript; layout needed before it lives in advent-scroll.css.
+// Card styles for content loaded after JavaScript; layout needed before it lives in advent-container.css.
 const css = `
-advent-scroll>advent-door{--advent-door-back:light-dark(#eadcc6,#6b5843)}
-advent-scroll>advent-door{--advent-scroll-accent:#146ebe;--advent-scroll-link:light-dark(var(--advent-scroll-accent),#7fb6ff)}
-advent-scroll>advent-door::part(contents){padding:1em 2.6em 1em 1.4em;background:var(--advent-scroll-card,light-dark(#fff,#1c2027));color:var(--advent-scroll-ink,light-dark(#16181d,#eceff3))}
-advent-scroll>advent-door:has(.cta)::part(contents){padding-block-end:4.4em}
-advent-scroll>advent-door h2{font-family:var(--advent-door-font,inherit);font-size:1.25em;line-height:1.2;font-weight:700;letter-spacing:normal;margin:.2em 0 .4em;padding:0;border:0}
-advent-scroll>advent-door p{margin:0 0 .6em;font-size:.95em}
-advent-scroll>advent-door small{color:var(--advent-scroll-muted,light-dark(#555c66,#a9b0ba));font-weight:600;font-size:.75em;text-transform:uppercase;letter-spacing:.08em}
-advent-scroll>advent-door .cta{position:absolute;inset-block-end:1em;inset-inline:1.4em 1em;display:flex;align-items:center;gap:1em}
-advent-scroll>advent-door .cta a{display:flex;align-items:center;gap:.35em;font-family:var(--advent-door-font,inherit);font-weight:700;font-size:.85em;color:var(--advent-scroll-link)}
-advent-scroll>advent-door .cta a:last-child{margin-inline-start:auto;gap:.4em;padding:.5em 1em;border-radius:.4em;font-size:1em;background:var(--advent-scroll-accent);color:#fff;text-decoration:none}
-advent-scroll>advent-door .cta a:last-child::after{content:"→"}
-advent-scroll>advent-door .cta a:last-child :is(wa-icon,[data-icon]){color:inherit}
-advent-scroll>advent-door .cta a:last-child:hover{background:color-mix(in srgb,var(--advent-scroll-accent) 80%,#000)}
-advent-scroll>advent-door .cta a:focus-visible{outline:3px solid var(--advent-door-focus,#ffc94a);outline-offset:2px}
+advent-container>advent-door{--advent-door-back:light-dark(#eadcc6,#6b5843)}
+advent-container>advent-door{--advent-container-accent:#146ebe;--advent-container-link:light-dark(var(--advent-container-accent),#7fb6ff)}
+advent-container>advent-door::part(contents){padding:1em 2.6em 1em 1.4em;background:var(--advent-container-card,light-dark(#fff,#1c2027));color:var(--advent-container-ink,light-dark(#16181d,#eceff3))}
+advent-container>advent-door:has(.cta)::part(contents){padding-block-end:4.4em}
+advent-container>advent-door h2{font-family:var(--advent-door-font,inherit);font-size:1.25em;line-height:1.2;font-weight:700;letter-spacing:normal;margin:.2em 0 .4em;padding:0;border:0}
+advent-container>advent-door p{margin:0 0 .6em;font-size:.95em}
+advent-container>advent-door small{color:var(--advent-container-muted,light-dark(#555c66,#a9b0ba));font-weight:600;font-size:.75em;text-transform:uppercase;letter-spacing:.08em}
+advent-container>advent-door .cta{position:absolute;inset-block-end:1em;inset-inline:1.4em 1em;display:flex;align-items:center;gap:1em}
+advent-container>advent-door .cta a{display:flex;align-items:center;gap:.35em;font-family:var(--advent-door-font,inherit);font-weight:700;font-size:.85em;color:var(--advent-container-link)}
+advent-container>advent-door .cta a:last-child{margin-inline-start:auto;gap:.4em;padding:.5em 1em;border-radius:.4em;font-size:1em;background:var(--advent-container-accent);color:#fff;text-decoration:none}
+advent-container>advent-door .cta a:last-child::after{content:"→"}
+advent-container>advent-door .cta a:last-child :is(wa-icon,[data-icon]){color:inherit}
+advent-container>advent-door .cta a:last-child:hover{background:color-mix(in srgb,var(--advent-container-accent) 80%,#000)}
+advent-container>advent-door .cta a:focus-visible{outline:3px solid var(--advent-door-focus,#ffc94a);outline-offset:2px}
 /* Button color follows the door's brand, darkened for 4.5:1 contrast with white text; links use the brand color itself on dark cards. */
-advent-scroll>advent-door:has(> [data-brand]:is(wa-icon[name=build-awesome],[data-icon=build-awesome])){--advent-scroll-accent:#00805a;--advent-scroll-link:light-dark(#00805a,#00a776)}
-advent-scroll>advent-door:has(> [data-brand]:is(wa-icon[name=font-awesome],[data-icon=font-awesome])){--advent-scroll-accent:#2f6fc4;--advent-scroll-link:light-dark(#2f6fc4,#548cd8)}
-advent-scroll>advent-door:has(> [data-brand]:is(wa-icon[name=web-awesome],[data-icon=web-awesome])){--advent-scroll-accent:#c9471f;--advent-scroll-link:light-dark(#c9471f,#f36945)}
-advent-scroll>advent-door [data-icon]{height:1em;width:auto;vertical-align:-.125em;fill:currentColor}
-advent-scroll .brand{white-space:nowrap}
-advent-scroll :is(wa-icon[family=brands][name=build-awesome],[data-icon=build-awesome]){color:#00a776}
-advent-scroll :is(wa-icon[family=brands][name=font-awesome],[data-icon=font-awesome]){color:#548cd8}
-advent-scroll :is(wa-icon[family=brands][name=web-awesome],[data-icon=web-awesome]){color:#f36945}
-advent-scroll>advent-door>[slot=front][data-brand]{inset:0;margin:auto;width:1em;height:1em;font-size:10em;color:#000;opacity:.12;pointer-events:none}
+advent-container>advent-door:has(> [data-brand]:is(wa-icon[name=build-awesome],[data-icon=build-awesome])){--advent-container-accent:#00805a;--advent-container-link:light-dark(#00805a,#00a776)}
+advent-container>advent-door:has(> [data-brand]:is(wa-icon[name=font-awesome],[data-icon=font-awesome])){--advent-container-accent:#2f6fc4;--advent-container-link:light-dark(#2f6fc4,#548cd8)}
+advent-container>advent-door:has(> [data-brand]:is(wa-icon[name=web-awesome],[data-icon=web-awesome])){--advent-container-accent:#c9471f;--advent-container-link:light-dark(#c9471f,#f36945)}
+advent-container>advent-door [data-icon]{height:1em;width:auto;vertical-align:-.125em;fill:currentColor}
+advent-container .brand{white-space:nowrap}
+advent-container :is(wa-icon[family=brands][name=build-awesome],[data-icon=build-awesome]){color:#00a776}
+advent-container :is(wa-icon[family=brands][name=font-awesome],[data-icon=font-awesome]){color:#548cd8}
+advent-container :is(wa-icon[family=brands][name=web-awesome],[data-icon=web-awesome]){color:#f36945}
+advent-container>advent-door>[slot=front][data-brand]{inset:0;margin:auto;width:1em;height:1em;font-size:10em;color:#000;opacity:.12;pointer-events:none}
 `;
 
 // Wraps <advent-door> elements: fills unlocked doors from a JSON `src`, puts a `[data-heading]` card before today's door and scrolls it into view.
-export class AdventScroll extends HTMLElement {
-	static tagName = "advent-scroll";
+export class AdventContainer extends HTMLElement {
+	static tagName = "advent-container";
 
 	static define(tag = this.tagName) {
 		if (!customElements.get(tag)) {
@@ -225,4 +225,4 @@ export class AdventScroll extends HTMLElement {
 	}
 }
 
-AdventScroll.define();
+AdventContainer.define();
