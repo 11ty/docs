@@ -87,6 +87,10 @@
 	color: #fff;
 	line-height: 1.1;
 }
+/* The site’s external link ::after color otherwise wins over the button’s white text. */
+.home-advent .cta a:last-child::after {
+	color: inherit;
+}
 </style>
 <is-land on:visible>
 <template data-island>
