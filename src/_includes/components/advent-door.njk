@@ -23,9 +23,9 @@
 <is-land on:visible>
 <template data-island>
 	<script type="module" src="{{ config.advent.door }}"></script>
-	<script type="module" src="{{ config.advent.window }}"></script>
+	<script type="module" src="{{ config.advent.scroll }}"></script>
 </template>
-<advent-window defer-hydration class="home-advent" src="https://advent-calendar.11ty.dev/service/content.json">
+<advent-scroll defer-hydration class="home-advent" src="/api/advent/content.json">
 	<div data-heading><h2>Advent of Awesome</h2><button type="button" data-today>Open Today</button></div>
 	<advent-door defer-hydration day="1" unlock="2026-12-01T00:00-06:00"></advent-door>
 	<advent-door defer-hydration day="2" unlock="2026-12-02T00:00-06:00"></advent-door>
@@ -63,5 +63,5 @@
 	<i class="fa-solid fa-tree" slot="tree"></i>
 	<i class="fa-solid fa-candy-cane" slot="candy-cane"></i>
 	<i class="fa-solid fa-window-maximize" slot="window-maximize"></i>
-</advent-window>
+</advent-scroll>
 </is-land>

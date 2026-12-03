@@ -1,0 +1,33 @@
+{
+	"doors": [
+		{
+			"day": 1,
+			"brand": "build-awesome",
+			"image": "ba-didelphis-awesomenicus.svg",
+			"imagePosition": "right -7em top 0 / auto 90%",
+			"html": "<h2>Let the browser pick the right image</h2><p>Lazy images can use <code>sizes=\"auto\"</code>, so the browser picks the right file from the rendered width. Let Build Awesome optimize your images without writing a <code>sizes</code> attribute.</p><div class=\"cta\"><a href=\"https://bsky.app/profile/11ty.dev/post/3mkbkvs5xr22v\"><wa-icon family=\"brands\" name=\"bluesky\" label=\"Source on Bluesky\"></wa-icon></a><a href=\"https://build.awesome.me/docs/plugins/image/\"><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon>Size me up</a></div>",
+			"confetti": "<wa-icon name=\"image\"></wa-icon><wa-icon name=\"star\"></wa-icon><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
+		},
+		{
+			"day": 2,
+			"brand": "font-awesome",
+			"image": "icon-wizard.svg",
+			"imagePosition": "right -3em top 3em / auto 80%",
+			"attributes": {
+				"confetti": "36",
+				"confetti-colors": "#146ebe #ffc94a #ffffff #7fb6ff"
+			},
+			"html": "<h2>Build a truly original icon</h2><p>The Icon Wizard lets you stack, shape and nudge parts of thousands of icons into one that's all yours.</p><div class=\"cta\"><a href=\"https://bsky.app/profile/fontawesome.com/post/3msbdgjdqfd2t\"><wa-icon family=\"brands\" name=\"bluesky\" label=\"Source on Bluesky\"></wa-icon></a><a href=\"https://fontawesome.com/icon-wizard\"><wa-icon family=\"brands\" name=\"font-awesome\"></wa-icon>Conjure an Icon</a></div>",
+			"confetti": "<wa-icon name=\"wand-magic-sparkles\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon><wa-icon name=\"bell\"></wa-icon><wa-icon name=\"tree\"></wa-icon><wa-icon name=\"candy-cane\"></wa-icon>"
+		},
+		{
+			"day": 3,
+			"brand": "web-awesome",
+			"attributes": {
+				"confetti-colors": "#f36945 #ffc94a #ffffff #ffb199"
+			},
+			"html": "<h2>Dialogs without JavaScript</h2><p>Point a button at a dialog with <code>data-dialog=\"open checkout\"</code> and <span class=\"brand\"><wa-icon family=\"brands\" name=\"web-awesome\"></wa-icon> Web Awesome</span> handles the rest. Drawers work the same way.</p><div class=\"cta\"><a href=\"https://bsky.app/profile/webawesome.com/post/3mxa3bnvfw222\"><wa-icon family=\"brands\" name=\"bluesky\" label=\"Source on Bluesky\"></wa-icon></a><a href=\"https://webawesome.com/docs/components/dialog/\"><wa-icon family=\"brands\" name=\"web-awesome\"></wa-icon>Open Sesame</a></div>",
+			"confetti": "<wa-icon family=\"brands\" name=\"web-awesome\"></wa-icon><wa-icon name=\"window-maximize\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon><wa-icon name=\"star\"></wa-icon>"
+		}
+	]
+}

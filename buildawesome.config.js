@@ -449,7 +449,8 @@ export default async function ($config) {
 	$config.addPassthroughCopy({
 		"src/js/*.js": "js/",
 		"src/css/type/*": "css/fonts/", // cera round pro
-		"src/css/advent-window.css": "css/advent-window.css",
+		"src/css/advent-scroll.css": "css/advent-scroll.css",
+		"src/api/advent/*": "api/advent/",
 		"src/_includes/components/throbber.js": "js/throbber.js",
 		"src/_includes/components/throbber.css": "css/throbber.css",
 		"src/_includes/components/possum-mascot.js": "js/possum-mascot.js",
