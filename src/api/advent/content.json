@@ -17,7 +17,7 @@
 				"confetti": "36",
 				"confetti-colors": "#146ebe #ffc94a #ffffff #7fb6ff"
 			},
-			"html": "<h2>Build a truly original icon</h2><p>The Icon Wizard lets you stack, shape and nudge parts of thousands of icons into one that's all yours.</p><div class=\"cta\"><a href=\"https://bsky.app/profile/fontawesome.com/post/3msbdgjdqfd2t\"><wa-icon family=\"brands\" name=\"bluesky\" label=\"Source on Bluesky\"></wa-icon></a><a href=\"https://fontawesome.com/icon-wizard\"><wa-icon family=\"brands\" name=\"font-awesome\"></wa-icon>Conjure an Icon</a></div>",
+			"html": "<h2>Build a truly original icon</h2><p>The Icon Wizard lets you stack, shape and nudge parts of thousands of icons into one that's all yours.</p><div class=\"cta\"><a href=\"https://bsky.app/profile/fontawesome.com/post/3msbdgjdqfd2t\"><wa-icon family=\"brands\" name=\"bluesky\" label=\"Source on Bluesky\"></wa-icon></a><a href=\"https://fontawesome.com/icons/wizard/\"><wa-icon family=\"brands\" name=\"font-awesome\"></wa-icon>Conjure an Icon</a></div>",
 			"confetti": "<wa-icon name=\"wand-magic-sparkles\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon><wa-icon name=\"bell\"></wa-icon><wa-icon name=\"tree\"></wa-icon><wa-icon name=\"candy-cane\"></wa-icon>"
 		},
 		{
