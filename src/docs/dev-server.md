@@ -211,4 +211,4 @@ Access to advanced `chokidar` configuration is available via the [`eleventyConfi
 
 ## Swap back to Browsersync
 
-Learn how to use Browsersync with Eleventy on the [Browsersync page](/docs/server-browsersync/#eleventy-browsersync-plugin).
+Learn how to use [Browsersync with Eleventy](/docs/server-browsersync/).
