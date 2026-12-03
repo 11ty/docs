@@ -449,7 +449,6 @@ export default async function ($config) {
 	$config.addPassthroughCopy({
 		"src/js/*.js": "js/",
 		"src/css/type/*": "css/fonts/", // cera round pro
-		"src/css/advent-container.css": "css/advent-container.css",
 		"src/api/advent/*": "api/advent/",
 		"src/_includes/components/throbber.js": "js/throbber.js",
 		"src/_includes/components/throbber.css": "css/throbber.css",
@@ -468,6 +467,9 @@ export default async function ($config) {
 		[resolveModule("@zachleat/filter-container")]: "js/filter-container.js",
 		[resolveModule("@zachleat/table-of-contents")]: "js/table-of-contents.js",
 		[resolveModule("lite-youtube-embed")]: `js/lite-yt-embed.js`,
+		[resolveModule("@11ty/advent-calendar/advent-door.js")]: "js/advent-door.js",
+		[resolveModule("@11ty/advent-calendar/advent-container.js")]: "js/advent-container.js",
+		[resolveModule("@11ty/advent-calendar/advent-container.css")]: "css/advent-container.css",
 		"node_modules/artificial-chart/artificial-chart.{css,js}": `static/`,
 
 		// Eleventy Editor
