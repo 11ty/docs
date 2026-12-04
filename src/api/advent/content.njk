@@ -15,6 +15,7 @@ const maxDay = (() => {
 	"doors": [
 		{% if maxDay >= 1 %}{
 			"day": 1,
+			"unlock": "2026-12-01T00:00-06:00",
 			"brand": "build-awesome",
 			"image": "ba-didelphis-awesomenicus.svg",
 			"imagePosition": "right -7em top 0 / auto 90%",
@@ -23,6 +24,7 @@ const maxDay = (() => {
 		}{% endif %}
 		{% if maxDay >= 2 %},{
 			"day": 2,
+			"unlock": "2026-12-02T00:00-06:00",
 			"brand": "font-awesome",
 			"image": "icon-wizard.svg",
 			"imagePosition": "right -3em top 3em / auto 80%",
@@ -35,6 +37,7 @@ const maxDay = (() => {
 		}{% endif %}
 		{% if maxDay >= 3 %},{
 			"day": 3,
+			"unlock": "2026-12-03T00:00-06:00",
 			"brand": "web-awesome",
 			"attributes": {
 				"confetti-colors": "#f36945 #ffc94a #ffffff #ffb199"
@@ -44,12 +47,14 @@ const maxDay = (() => {
 		}{% endif %}
 		{% if maxDay >= 4 %},{
 			"day": 4,
+			"unlock": "2026-12-04T00:00-06:00",
 			"brand": "build-awesome",
 			"html": "<h2>JavaScript Front Matter</h2><p>Start a template with <code>---js</code> and every top-level variable and function becomes data for that page. Top-level <code>await</code> and dynamic imports work too, with no plugin or config required. Works in Eleventy v3.0+.</p><div class=\"cta\"><a href=\"https://bsky.app/profile/11ty.dev/post/3mtedqq5kr42x\"><wa-icon family=\"brands\" name=\"bluesky\" label=\"Source on Bluesky\"></wa-icon></a><a href=\"https://build.awesome.me/docs/data-frontmatter/#javascript-front-matter\"><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon>Run with it</a></div>",
 			"confetti": "<wa-icon family=\"brands\" name=\"js\"></wa-icon><wa-icon name=\"code\"></wa-icon><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
 		}{% endif %}
 		{% if maxDay >= 5 %},{
 			"day": 5,
+			"unlock": "2026-12-05T00:00-06:00",
 			"brand": "font-awesome",
 			"attributes": {
 				"confetti-colors": "#146ebe #ffc94a #ffffff #7fb6ff"
@@ -59,6 +64,7 @@ const maxDay = (() => {
 		}{% endif %}
 		{% if maxDay >= 6 %},{
 			"day": 6,
+			"unlock": "2026-12-06T00:00-06:00",
 			"brand": "web-awesome",
 			"attributes": {
 				"confetti-colors": "#f36945 #ffc94a #ffffff #ffb199"
@@ -68,12 +74,14 @@ const maxDay = (() => {
 		}{% endif %}
 		{% if maxDay >= 7 %},{
 			"day": 7,
+			"unlock": "2026-12-07T00:00-06:00",
 			"brand": "build-awesome",
 			"html": "<h2>A bundle on every page</h2><p>Add a bundle to every page with no template changes: <code>$config.addBundle(\"css\", { inject: \"inline\" })</code>. Available in Build Awesome 4.0 prereleases.</p><div class=\"cta\"><a href=\"https://github.com/11ty/eleventy-plugin-bundle/releases\"><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon>Unwrap it</a></div>",
 			"confetti": "<wa-icon name=\"box\"></wa-icon><wa-icon name=\"gift\"></wa-icon><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
 		}{% endif %}
 		{% if maxDay >= 8 %},{
 			"day": 8,
+			"unlock": "2026-12-08T00:00-06:00",
 			"brand": "font-awesome",
 			"attributes": {
 				"confetti-colors": "#146ebe #ffc94a #ffffff #7fb6ff"
@@ -83,6 +91,7 @@ const maxDay = (() => {
 		}{% endif %}
 		{% if maxDay >= 9 %},{
 			"day": 9,
+			"unlock": "2026-12-09T00:00-06:00",
 			"brand": "web-awesome",
 			"attributes": {
 				"confetti-colors": "#f36945 #ffc94a #ffffff #ffb199"
@@ -92,12 +101,14 @@ const maxDay = (() => {
 		}{% endif %}
 		{% if maxDay >= 10 %},{
 			"day": 10,
+			"unlock": "2026-12-10T00:00-06:00",
 			"brand": "build-awesome",
 			"html": "<h2>Validate your front matter</h2><p>Check front matter at build time with <code>eleventyDataSchema</code> and Zod. Bad data fails the build and names the file. Works in Eleventy v3.0+.</p><div class=\"cta\"><a href=\"https://build.awesome.me/docs/data-validate/\"><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon>Check yourself</a></div>",
 			"confetti": "<wa-icon name=\"circle-check\"></wa-icon><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon><wa-icon name=\"star\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
 		}{% endif %}
 {% if maxDay >= 11 %},{
 			"day": 11,
+			"unlock": "2026-12-11T00:00-06:00",
 			"brand": "font-awesome",
 			"attributes": {
 				"confetti-colors": "#146ebe #ffc94a #ffffff #7fb6ff"
@@ -107,6 +118,7 @@ const maxDay = (() => {
 		}{% endif %}
 		{% if maxDay >= 12 %},{
 			"day": 12,
+			"unlock": "2026-12-12T00:00-06:00",
 			"brand": "web-awesome",
 			"attributes": {
 				"confetti-colors": "#f36945 #ffc94a #ffffff #ffb199"
@@ -116,12 +128,14 @@ const maxDay = (() => {
 		}{% endif %}
 		{% if maxDay >= 13 %},{
 			"day": 13,
+			"unlock": "2026-12-13T00:00-06:00",
 			"brand": "build-awesome",
 			"html": "<h2>Templates without files</h2><p>A plugin can add <code>robots.txt</code>, 404 pages and sitemaps with no files at all, using virtual templates and <code>addTemplate</code>.</p><div class=\"cta\"><a href=\"https://build.awesome.me/docs/virtual-templates/\"><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon>Go virtual</a></div>",
 			"confetti": "<wa-icon name=\"robot\"></wa-icon><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon><wa-icon name=\"star\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
 		}{% endif %}
 		{% if maxDay >= 14 %},{
 			"day": 14,
+			"unlock": "2026-12-14T00:00-06:00",
 			"brand": "font-awesome",
 			"attributes": {
 				"confetti-colors": "#146ebe #ffc94a #ffffff #7fb6ff"
@@ -131,6 +145,7 @@ const maxDay = (() => {
 		}{% endif %}
 		{% if maxDay >= 15 %},{
 			"day": 15,
+			"unlock": "2026-12-15T00:00-06:00",
 			"brand": "web-awesome",
 			"attributes": {
 				"confetti-colors": "#f36945 #ffc94a #ffffff #ffb199"
@@ -140,12 +155,14 @@ const maxDay = (() => {
 		}{% endif %}
 		{% if maxDay >= 16 %},{
 			"day": 16,
+			"unlock": "2026-12-16T00:00-06:00",
 			"brand": "build-awesome",
 			"html": "<h2>Per-page icon spritesheets</h2><p><code>@11ty/font-awesome</code> builds an SVG spritesheet of only the icons each page uses. Write <code>&lt;i class=\"fa-solid fa-poo\"&gt;&lt;/i&gt;</code> as usual.</p><div class=\"cta\"><a href=\"https://github.com/11ty/eleventy-plugin-font-awesome\"><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon>Sprite me</a></div>",
 			"confetti": "<wa-icon family=\"brands\" name=\"font-awesome\"></wa-icon><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon><wa-icon name=\"star\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
 		}{% endif %}
 		{% if maxDay >= 17 %},{
 			"day": 17,
+			"unlock": "2026-12-17T00:00-06:00",
 			"brand": "font-awesome",
 			"attributes": {
 				"confetti-colors": "#146ebe #ffc94a #ffffff #7fb6ff"
@@ -155,6 +172,7 @@ const maxDay = (() => {
 		}{% endif %}
 		{% if maxDay >= 18 %},{
 			"day": 18,
+			"unlock": "2026-12-18T00:00-06:00",
 			"brand": "web-awesome",
 			"attributes": {
 				"confetti-colors": "#f36945 #ffc94a #ffffff #ffb199"
@@ -164,12 +182,14 @@ const maxDay = (() => {
 		}{% endif %}
 		{% if maxDay >= 19 %},{
 			"day": 19,
+			"unlock": "2026-12-19T00:00-06:00",
 			"brand": "build-awesome",
 			"html": "<h2>Leave WordPress in 3 minutes</h2><p>This video shows how to move off WordPress with <code>@11ty/import</code> in about three minutes.</p><div class=\"cta\"><a href=\"https://build.awesome.me/docs/migrate/wordpress/\"><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon>Pack your bags</a></div>",
 			"confetti": "<wa-icon name=\"suitcase\"></wa-icon><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon><wa-icon name=\"star\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
 		}{% endif %}
 		{% if maxDay >= 20 %},{
 			"day": 20,
+			"unlock": "2026-12-20T00:00-06:00",
 			"brand": "font-awesome",
 			"attributes": {
 				"confetti-colors": "#146ebe #ffc94a #ffffff #7fb6ff"
@@ -179,6 +199,7 @@ const maxDay = (() => {
 		}{% endif %}
 		{% if maxDay >= 21 %},{
 			"day": 21,
+			"unlock": "2026-12-21T00:00-06:00",
 			"brand": "web-awesome",
 			"attributes": {
 				"confetti-colors": "#f36945 #ffc94a #ffffff #ffb199"
@@ -188,12 +209,14 @@ const maxDay = (() => {
 		}{% endif %}
 		{% if maxDay >= 22 %},{
 			"day": 22,
+			"unlock": "2026-12-22T00:00-06:00",
 			"brand": "build-awesome",
 			"html": "<h2>Official Svelte 5 plugin</h2><p>Server-render <code>.svelte</code> files with no client JavaScript. Component CSS goes to the <code>css</code> bundle and <code>&lt;svelte:head&gt;</code> to <code>head</code>.</p><div class=\"cta\"><a href=\"https://github.com/11ty/plugin-template-languages/releases\"><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon>Get svelte</a></div>",
 			"confetti": "<wa-icon name=\"code\"></wa-icon><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon><wa-icon name=\"star\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
 		}{% endif %}
 		{% if maxDay >= 23 %},{
 			"day": 23,
+			"unlock": "2026-12-23T00:00-06:00",
 			"brand": "font-awesome",
 			"attributes": {
 				"confetti-colors": "#146ebe #ffc94a #ffffff #7fb6ff"
@@ -203,6 +226,7 @@ const maxDay = (() => {
 		}{% endif %}
 		{% if maxDay >= 24 %},{
 			"day": 24,
+			"unlock": "2026-12-24T00:00-06:00",
 			"brand": "web-awesome",
 			"attributes": {
 				"confetti-colors": "#f36945 #ffc94a #ffffff #ffb199"
