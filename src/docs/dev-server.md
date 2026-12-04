@@ -134,8 +134,8 @@ Using the [`tiny-open` npm package](https://www.npmjs.com/package/tiny-open). [D
 ```js
 import open from "tiny-open";
 
-export default (eleventyConfig) => {
-	eleventyConfig.setServerOptions({
+export default ($config) => {
+	$config.setServerOptions({
 		ready: function (server) {
 				let url = server.getServerUrl("localhost");
 				open(url);
