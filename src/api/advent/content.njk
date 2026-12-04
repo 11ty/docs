@@ -6,9 +6,8 @@ const maxDay = (() => {
 	}
 	const MS_PER_DAY = 24 * 60 * 60 * 1000;
 	const daysSinceDoorOne = Math.floor((Date.now() - Date.parse("2026-12-01T00:00-06:00")) / MS_PER_DAY);
-	const todaysDoor = daysSinceDoorOne + 1;
-	// Publish each door no more than a day early.
-	return todaysDoor + 1;
+	// Only publish doors whose unlock time has passed.
+	return daysSinceDoorOne + 1;
 })();
 ---
 {
