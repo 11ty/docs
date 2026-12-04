@@ -1,0 +1,214 @@
+---js
+const permalink = "/api/advent/content.json";
+const maxDay = (() => {
+	if (process.env.BUILDAWESOME_RUN_MODE === "serve") {
+		return 24;
+	}
+	const MS_PER_DAY = 24 * 60 * 60 * 1000;
+	const daysSinceDoorOne = Math.floor((Date.now() - Date.parse("2026-12-01T00:00-06:00")) / MS_PER_DAY);
+	const todaysDoor = daysSinceDoorOne + 1;
+	// Publish each door no more than a day early.
+	return todaysDoor + 1;
+})();
+---
+{
+	"doors": [
+		{% if maxDay >= 1 %}{
+			"day": 1,
+			"brand": "build-awesome",
+			"image": "ba-didelphis-awesomenicus.svg",
+			"imagePosition": "right -7em top 0 / auto 90%",
+			"html": "<h2>Let the browser pick the right image</h2><p>Lazy images can use <code>sizes=\"auto\"</code>, so the browser picks the right file from the rendered width. Let Build Awesome optimize your images without writing a <code>sizes</code> attribute.</p><div class=\"cta\"><a href=\"https://bsky.app/profile/11ty.dev/post/3mkbkvs5xr22v\"><wa-icon family=\"brands\" name=\"bluesky\" label=\"Source on Bluesky\"></wa-icon></a><a href=\"https://build.awesome.me/docs/plugins/image/\"><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon>Size me up</a></div>",
+			"confetti": "<wa-icon name=\"image\"></wa-icon><wa-icon name=\"star\"></wa-icon><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
+		}{% endif %}
+		{% if maxDay >= 2 %},{
+			"day": 2,
+			"brand": "font-awesome",
+			"image": "icon-wizard.svg",
+			"imagePosition": "right -3em top 3em / auto 80%",
+			"attributes": {
+				"confetti": "36",
+				"confetti-colors": "#146ebe #ffc94a #ffffff #7fb6ff"
+			},
+			"html": "<h2>Build a truly original icon</h2><p>The Icon Wizard lets you stack, shape and nudge parts of thousands of icons into one that's all yours.</p><div class=\"cta\"><a href=\"https://bsky.app/profile/fontawesome.com/post/3msbdgjdqfd2t\"><wa-icon family=\"brands\" name=\"bluesky\" label=\"Source on Bluesky\"></wa-icon></a><a href=\"https://fontawesome.com/icons/wizard/\"><wa-icon family=\"brands\" name=\"font-awesome\"></wa-icon>Conjure an Icon</a></div>",
+			"confetti": "<wa-icon name=\"wand-magic-sparkles\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon><wa-icon name=\"bell\"></wa-icon><wa-icon name=\"tree\"></wa-icon><wa-icon name=\"candy-cane\"></wa-icon>"
+		}{% endif %}
+		{% if maxDay >= 3 %},{
+			"day": 3,
+			"brand": "web-awesome",
+			"attributes": {
+				"confetti-colors": "#f36945 #ffc94a #ffffff #ffb199"
+			},
+			"html": "<h2>Dialogs without JavaScript</h2><p>Point a button at a dialog with <code>data-dialog=\"open checkout\"</code> and <span class=\"brand\"><wa-icon family=\"brands\" name=\"web-awesome\"></wa-icon> Web Awesome</span> handles the rest. Drawers work the same way.</p><div class=\"cta\"><a href=\"https://bsky.app/profile/webawesome.com/post/3mxa3bnvfw222\"><wa-icon family=\"brands\" name=\"bluesky\" label=\"Source on Bluesky\"></wa-icon></a><a href=\"https://webawesome.com/docs/components/dialog/\"><wa-icon family=\"brands\" name=\"web-awesome\"></wa-icon>Open Sesame</a></div>",
+			"confetti": "<wa-icon family=\"brands\" name=\"web-awesome\"></wa-icon><wa-icon name=\"window-maximize\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon><wa-icon name=\"star\"></wa-icon>"
+		}{% endif %}
+		{% if maxDay >= 4 %},{
+			"day": 4,
+			"brand": "build-awesome",
+			"html": "<h2>JavaScript Front Matter</h2><p>Start a template with <code>---js</code> and every top-level variable and function becomes data for that page. Top-level <code>await</code> and dynamic imports work too, with no plugin or config required. Works in Eleventy v3.0+.</p><div class=\"cta\"><a href=\"https://bsky.app/profile/11ty.dev/post/3mtedqq5kr42x\"><wa-icon family=\"brands\" name=\"bluesky\" label=\"Source on Bluesky\"></wa-icon></a><a href=\"https://build.awesome.me/docs/data-frontmatter/#javascript-front-matter\"><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon>Run with it</a></div>",
+			"confetti": "<wa-icon family=\"brands\" name=\"js\"></wa-icon><wa-icon name=\"code\"></wa-icon><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
+		}{% endif %}
+		{% if maxDay >= 5 %},{
+			"day": 5,
+			"brand": "font-awesome",
+			"attributes": {
+				"confetti-colors": "#146ebe #ffc94a #ffffff #7fb6ff"
+			},
+			"html": "<h2>Blast off with Space Awesome</h2><p>A retro text adventure you play right in your browser. Captain the SS Adventurer, hire a crew, and try to make it to Clawdora 9.</p><div class=\"cta\"><a href=\"https://spaceawesome.io\"><wa-icon family=\"brands\" name=\"font-awesome\"></wa-icon>Launch the game</a></div>",
+			"confetti": "<wa-icon name=\"rocket\"></wa-icon><wa-icon name=\"moon\"></wa-icon><wa-icon name=\"star\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
+		}{% endif %}
+		{% if maxDay >= 6 %},{
+			"day": 6,
+			"brand": "web-awesome",
+			"attributes": {
+				"confetti-colors": "#f36945 #ffc94a #ffffff #ffb199"
+			},
+			"html": "<h2>Count down to Christmas</h2><p>Nineteen days to go! Count them down on your own site with <code>&lt;wa-counter&gt;</code>, new and experimental in Web Awesome 3.15.</p><div class=\"cta\"><a href=\"https://bsky.app/profile/webawesome.com/post/3n2k3hjd5nc25\"><wa-icon family=\"brands\" name=\"bluesky\" label=\"Source on Bluesky\"></wa-icon></a><a href=\"https://webawesome.com/docs/components/counter/\"><wa-icon family=\"brands\" name=\"web-awesome\"></wa-icon>Start counting</a></div>",
+			"confetti": "<wa-icon name=\"tree\"></wa-icon><wa-icon name=\"gift\"></wa-icon><wa-icon family=\"brands\" name=\"web-awesome\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
+		}{% endif %}
+		{% if maxDay >= 7 %},{
+			"day": 7,
+			"brand": "build-awesome",
+			"html": "<h2>A bundle on every page</h2><p>Add a bundle to every page with no template changes: <code>$config.addBundle(\"css\", { inject: \"inline\" })</code>. Available in Build Awesome 4.0 prereleases.</p><div class=\"cta\"><a href=\"https://github.com/11ty/eleventy-plugin-bundle/releases\"><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon>Unwrap it</a></div>",
+			"confetti": "<wa-icon name=\"box\"></wa-icon><wa-icon name=\"gift\"></wa-icon><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
+		}{% endif %}
+		{% if maxDay >= 8 %},{
+			"day": 8,
+			"brand": "font-awesome",
+			"attributes": {
+				"confetti-colors": "#146ebe #ffc94a #ffffff #7fb6ff"
+			},
+			"html": "<h2>Give your icons some moves</h2><p>Add <code>fa-jello</code>, <code>fa-swing</code>, <code>fa-float</code> or <code>fa-buzz</code> to any icon and watch it go. They’re free for everyone.</p><div class=\"cta\"><a href=\"https://docs.fontawesome.com/web/style/animate\"><wa-icon family=\"brands\" name=\"font-awesome\"></wa-icon>Get moving</a></div>",
+			"confetti": "<wa-icon name=\"bell\"></wa-icon><wa-icon name=\"wand-magic-sparkles\"></wa-icon><wa-icon name=\"star\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
+		}{% endif %}
+		{% if maxDay >= 9 %},{
+			"day": 9,
+			"brand": "web-awesome",
+			"attributes": {
+				"confetti-colors": "#f36945 #ffc94a #ffffff #ffb199"
+			},
+			"html": "<h2>HTML includes</h2><p>Pull shared markup into any page with <code>&lt;wa-include src=\"/footer.html\"&gt;</code>. HTML should’ve had includes 25 years ago!</p><div class=\"cta\"><a href=\"https://bsky.app/profile/webawesome.com/post/3mzixtwylws2k\"><wa-icon family=\"brands\" name=\"bluesky\" label=\"Source on Bluesky\"></wa-icon></a><a href=\"https://webawesome.com/docs/components/include/\"><wa-icon family=\"brands\" name=\"web-awesome\"></wa-icon>Include me in</a></div>",
+			"confetti": "<wa-icon name=\"file-code\"></wa-icon><wa-icon family=\"brands\" name=\"web-awesome\"></wa-icon><wa-icon name=\"star\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
+		}{% endif %}
+		{% if maxDay >= 10 %},{
+			"day": 10,
+			"brand": "build-awesome",
+			"html": "<h2>Validate your front matter</h2><p>Check front matter at build time with <code>eleventyDataSchema</code> and Zod. Bad data fails the build and names the file. Works in Eleventy v3.0+.</p><div class=\"cta\"><a href=\"https://build.awesome.me/docs/data-validate/\"><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon>Check yourself</a></div>",
+			"confetti": "<wa-icon name=\"circle-check\"></wa-icon><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon><wa-icon name=\"star\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
+		}{% endif %}
+{% if maxDay >= 11 %},{
+			"day": 11,
+			"brand": "font-awesome",
+			"attributes": {
+				"confetti-colors": "#146ebe #ffc94a #ffffff #7fb6ff"
+			},
+			"html": "<h2>Free icons, in your colors</h2><p>Open any free icon, pick a color, and download it as an SVG or PNG. You don’t need an account, and there are thousands of open-source icons to choose from.</p><div class=\"cta\"><a href=\"https://fontawesome.com/search?ic=free\"><wa-icon family=\"brands\" name=\"font-awesome\"></wa-icon>Find an icon</a></div>",
+			"confetti": "<wa-icon name=\"palette\"></wa-icon><wa-icon family=\"brands\" name=\"font-awesome\"></wa-icon><wa-icon name=\"star\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
+		}{% endif %}
+		{% if maxDay >= 12 %},{
+			"day": 12,
+			"brand": "web-awesome",
+			"attributes": {
+				"confetti-colors": "#f36945 #ffc94a #ffffff #ffb199"
+			},
+			"html": "<h2>Layouts without writing CSS</h2><p>Arrange a page with <code>wa-stack</code>, <code>wa-cluster</code>, <code>wa-split</code>, <code>wa-flank</code>, <code>wa-frame</code> and <code>wa-grid</code>, then tune the grid with <code>--min-column-size</code>.</p><div class=\"cta\"><a href=\"https://bsky.app/profile/webawesome.com/post/3mz42njiyd22x\"><wa-icon family=\"brands\" name=\"bluesky\" label=\"Source on Bluesky\"></wa-icon></a><a href=\"https://webawesome.com/docs/layout/\"><wa-icon family=\"brands\" name=\"web-awesome\"></wa-icon>Fall in line</a></div>",
+			"confetti": "<wa-icon name=\"table-cells\"></wa-icon><wa-icon family=\"brands\" name=\"web-awesome\"></wa-icon><wa-icon name=\"star\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
+		}{% endif %}
+		{% if maxDay >= 13 %},{
+			"day": 13,
+			"brand": "build-awesome",
+			"html": "<h2>Templates without files</h2><p>A plugin can add <code>robots.txt</code>, 404 pages and sitemaps with no files at all, using virtual templates and <code>addTemplate</code>.</p><div class=\"cta\"><a href=\"https://build.awesome.me/docs/virtual-templates/\"><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon>Go virtual</a></div>",
+			"confetti": "<wa-icon name=\"robot\"></wa-icon><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon><wa-icon name=\"star\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
+		}{% endif %}
+		{% if maxDay >= 14 %},{
+			"day": 14,
+			"brand": "font-awesome",
+			"attributes": {
+				"confetti-colors": "#146ebe #ffc94a #ffffff #7fb6ff"
+			},
+			"html": "<h2>Let your agent pick the icon</h2><p>Run <code>npx skills add FortAwesome/fontawesome-agent-tools</code>, then ask your coding agent for an icon. It finds the right one and adds it to your project.</p><div class=\"cta\"><a href=\"https://fontawesome.com/ai\"><wa-icon family=\"brands\" name=\"font-awesome\"></wa-icon>Meet the tools</a></div>",
+			"confetti": "<wa-icon name=\"robot\"></wa-icon><wa-icon name=\"wand-magic-sparkles\"></wa-icon><wa-icon name=\"star\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
+		}{% endif %}
+		{% if maxDay >= 15 %},{
+			"day": 15,
+			"brand": "web-awesome",
+			"attributes": {
+				"confetti-colors": "#f36945 #ffc94a #ffffff #ffb199"
+			},
+			"html": "<h2>Theme plain HTML</h2><p>Style plain <code>&lt;button&gt;</code>, <code>&lt;input&gt;</code>, <code>&lt;table&gt;</code> and <code>&lt;dialog&gt;</code> elements with <code>native.css</code>.</p><div class=\"cta\"><a href=\"https://bsky.app/profile/webawesome.com/post/3mya735xqu223\"><wa-icon family=\"brands\" name=\"bluesky\" label=\"Source on Bluesky\"></wa-icon></a><a href=\"https://webawesome.com/docs/utilities/native/\"><wa-icon family=\"brands\" name=\"web-awesome\"></wa-icon>Go native</a></div>",
+			"confetti": "<wa-icon family=\"brands\" name=\"html5\"></wa-icon><wa-icon family=\"brands\" name=\"web-awesome\"></wa-icon><wa-icon name=\"star\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
+		}{% endif %}
+		{% if maxDay >= 16 %},{
+			"day": 16,
+			"brand": "build-awesome",
+			"html": "<h2>Per-page icon spritesheets</h2><p><code>@11ty/font-awesome</code> builds an SVG spritesheet of only the icons each page uses. Write <code>&lt;i class=\"fa-solid fa-poo\"&gt;&lt;/i&gt;</code> as usual.</p><div class=\"cta\"><a href=\"https://github.com/11ty/eleventy-plugin-font-awesome\"><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon>Sprite me</a></div>",
+			"confetti": "<wa-icon family=\"brands\" name=\"font-awesome\"></wa-icon><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon><wa-icon name=\"star\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
+		}{% endif %}
+		{% if maxDay >= 17 %},{
+			"day": 17,
+			"brand": "font-awesome",
+			"attributes": {
+				"confetti-colors": "#146ebe #ffc94a #ffffff #7fb6ff"
+			},
+			"html": "<h2>Build a user icon of your own</h2><p>Open the User Blender tab in the Icon Wizard to mix and match our user heads and bodies. Try a pilot’s head on a chef’s body, or any combo you like.</p><div class=\"cta\"><a href=\"https://fontawesome.com/icons/wizard\"><wa-icon family=\"brands\" name=\"font-awesome\"></wa-icon>Start blending</a></div>",
+			"confetti": "<wa-icon name=\"user\"></wa-icon><wa-icon name=\"wand-magic-sparkles\"></wa-icon><wa-icon name=\"star\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
+		}{% endif %}
+		{% if maxDay >= 18 %},{
+			"day": 18,
+			"brand": "web-awesome",
+			"attributes": {
+				"confetti-colors": "#f36945 #ffc94a #ffffff #ffb199"
+			},
+			"html": "<h2>Dates of birth, minus the clicking</h2><p>Skip 400 clicks on “previous month” with <code>&lt;wa-known-date&gt;</code>. Stable in Web Awesome 3.13.</p><div class=\"cta\"><a href=\"https://bsky.app/profile/webawesome.com/post/3mycvupt3fs27\"><wa-icon family=\"brands\" name=\"bluesky\" label=\"Source on Bluesky\"></wa-icon></a><a href=\"https://webawesome.com/docs/components/known-date/\"><wa-icon family=\"brands\" name=\"web-awesome\"></wa-icon>Pick a date</a></div>",
+			"confetti": "<wa-icon name=\"calendar\"></wa-icon><wa-icon name=\"cake-candles\"></wa-icon><wa-icon family=\"brands\" name=\"web-awesome\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
+		}{% endif %}
+		{% if maxDay >= 19 %},{
+			"day": 19,
+			"brand": "build-awesome",
+			"html": "<h2>Leave WordPress in 3 minutes</h2><p>This video shows how to move off WordPress with <code>@11ty/import</code> in about three minutes.</p><div class=\"cta\"><a href=\"https://build.awesome.me/docs/migrate/wordpress/\"><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon>Pack your bags</a></div>",
+			"confetti": "<wa-icon name=\"suitcase\"></wa-icon><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon><wa-icon name=\"star\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
+		}{% endif %}
+		{% if maxDay >= 20 %},{
+			"day": 20,
+			"brand": "font-awesome",
+			"attributes": {
+				"confetti-colors": "#146ebe #ffc94a #ffffff #7fb6ff"
+			},
+			"html": "<h2>A new icon puzzle every day</h2><p>Iconeke is our free daily puzzle. Decode the icons to find the answer, keep your streak going, and earn badges along the way.</p><div class=\"cta\"><a href=\"https://fontawesome.com/puzzle\"><wa-icon family=\"brands\" name=\"font-awesome\"></wa-icon>Crack the code</a></div>",
+			"confetti": "<wa-icon name=\"puzzle-piece\"></wa-icon><wa-icon name=\"trophy\"></wa-icon><wa-icon name=\"star\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
+		}{% endif %}
+		{% if maxDay >= 21 %},{
+			"day": 21,
+			"brand": "web-awesome",
+			"attributes": {
+				"confetti-colors": "#f36945 #ffc94a #ffffff #ffb199"
+			},
+			"html": "<h2>Rotating holiday greetings</h2><p>Show a different greeting on each visit with <code>&lt;wa-random-content&gt;</code>. Stable in Web Awesome 3.10.</p><div class=\"cta\"><a href=\"https://bsky.app/profile/webawesome.com/post/3mwqlcy4c5c27\"><wa-icon family=\"brands\" name=\"bluesky\" label=\"Source on Bluesky\"></wa-icon></a><a href=\"https://webawesome.com/docs/components/random-content/\"><wa-icon family=\"brands\" name=\"web-awesome\"></wa-icon>Mix it up</a></div>",
+			"confetti": "<wa-icon name=\"shuffle\"></wa-icon><wa-icon name=\"gift\"></wa-icon><wa-icon family=\"brands\" name=\"web-awesome\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
+		}{% endif %}
+		{% if maxDay >= 22 %},{
+			"day": 22,
+			"brand": "build-awesome",
+			"html": "<h2>Official Svelte 5 plugin</h2><p>Server-render <code>.svelte</code> files with no client JavaScript. Component CSS goes to the <code>css</code> bundle and <code>&lt;svelte:head&gt;</code> to <code>head</code>.</p><div class=\"cta\"><a href=\"https://github.com/11ty/plugin-template-languages/releases\"><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon>Get svelte</a></div>",
+			"confetti": "<wa-icon name=\"code\"></wa-icon><wa-icon family=\"brands\" name=\"build-awesome\"></wa-icon><wa-icon name=\"star\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
+		}{% endif %}
+		{% if maxDay >= 23 %},{
+			"day": 23,
+			"brand": "font-awesome",
+			"attributes": {
+				"confetti-colors": "#146ebe #ffc94a #ffffff #7fb6ff"
+			},
+			"html": "<h2>Never miss an update</h2><p>Our changelog now covers the whole site and app, not just new icons. Every entry has a one-line headline, and there’s a feed you can add to your favorite reader.</p><div class=\"cta\"><a href=\"https://fontawesome.com/changelog\"><wa-icon family=\"brands\" name=\"font-awesome\"></wa-icon>Subscribe</a></div>",
+			"confetti": "<wa-icon name=\"rss\"></wa-icon><wa-icon name=\"bell\"></wa-icon><wa-icon name=\"star\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
+		}{% endif %}
+		{% if maxDay >= 24 %},{
+			"day": 24,
+			"brand": "web-awesome",
+			"attributes": {
+				"confetti-colors": "#f36945 #ffc94a #ffffff #ffb199"
+			},
+			"html": "<h2>One form control for verification codes</h2><p>Collect a one-time code with a single <code>&lt;wa-otp-input length=\"6\" format=\"###-###\"&gt;</code>. Stable in Web Awesome 3.13.</p><div class=\"cta\"><a href=\"https://bsky.app/profile/webawesome.com/post/3mw6vdr4wn22g\"><wa-icon family=\"brands\" name=\"bluesky\" label=\"Source on Bluesky\"></wa-icon></a><a href=\"https://webawesome.com/docs/components/otp-input/\"><wa-icon family=\"brands\" name=\"web-awesome\"></wa-icon>Enter the code</a></div>",
+			"confetti": "<wa-icon name=\"key\"></wa-icon><wa-icon name=\"lock\"></wa-icon><wa-icon family=\"brands\" name=\"web-awesome\"></wa-icon><wa-icon name=\"snowflake\"></wa-icon>"
+		}{% endif %}
+	]
+}

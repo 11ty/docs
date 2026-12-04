@@ -20,6 +20,10 @@
 .home-advent .cta a:last-child::after {
 	color: inherit;
 }
+/* Drops the site’s CSS-only GitHub favicon; doors already show a brand icon. */
+.home-advent .cta a[href]::before {
+	content: none;
+}
 </style>
 <is-land on:visible>
 <template data-island>
@@ -27,7 +31,7 @@
 	<script type="module" src="/js/advent-container.js"></script>
 </template>
 <advent-container defer-hydration class="home-advent" src="/api/advent/content.json">
-	<div data-heading><h2>Advent of Awesome</h2><button type="button" data-today>Open Today</button></div>
+	<div data-heading><h2>Advent of Awesome</h2><button type="button" data-today>Open Today</button>{% if eleventy.env.runMode == "serve" %}<button type="button" data-today data-toggle-all>Toggle all</button>{% endif %}</div>
 	<advent-door defer-hydration day="1" unlock="2026-12-01T00:00-06:00"></advent-door>
 	<advent-door defer-hydration day="2" unlock="2026-12-02T00:00-06:00"></advent-door>
 	<advent-door defer-hydration day="3" unlock="2026-12-03T00:00-06:00"></advent-door>
@@ -64,5 +68,46 @@
 	<i class="fa-solid fa-tree" slot="tree"></i>
 	<i class="fa-solid fa-candy-cane" slot="candy-cane"></i>
 	<i class="fa-solid fa-window-maximize" slot="window-maximize"></i>
+	<i class="fa-brands fa-js" slot="js"></i>
+	<i class="fa-brands fa-html5" slot="html5"></i>
+	<i class="fa-solid fa-code" slot="code"></i>
+	<i class="fa-solid fa-rocket" slot="rocket"></i>
+	<i class="fa-solid fa-moon" slot="moon"></i>
+	<i class="fa-solid fa-key" slot="key"></i>
+	<i class="fa-solid fa-lock" slot="lock"></i>
+	<i class="fa-solid fa-box" slot="box"></i>
+	<i class="fa-solid fa-gift" slot="gift"></i>
+	<i class="fa-solid fa-file-code" slot="file-code"></i>
+	<i class="fa-solid fa-circle-check" slot="circle-check"></i>
+	<i class="fa-solid fa-palette" slot="palette"></i>
+	<i class="fa-solid fa-table-cells" slot="table-cells"></i>
+	<i class="fa-solid fa-robot" slot="robot"></i>
+	<i class="fa-solid fa-user" slot="user"></i>
+	<i class="fa-solid fa-calendar" slot="calendar"></i>
+	<i class="fa-solid fa-cake-candles" slot="cake-candles"></i>
+	<i class="fa-solid fa-suitcase" slot="suitcase"></i>
+	<i class="fa-solid fa-puzzle-piece" slot="puzzle-piece"></i>
+	<i class="fa-solid fa-trophy" slot="trophy"></i>
+	<i class="fa-solid fa-shuffle" slot="shuffle"></i>
+	<i class="fa-solid fa-rss" slot="rss"></i>
 </advent-container>
 </is-land>
+{%- if eleventy.env.runMode == "serve" %}
+<script type="module">
+// Dev server only: unlocks every door by moving the clock past Christmas, then opens or closes them all.
+document.querySelector("[data-toggle-all]")?.addEventListener("click", async e => {
+	e.stopPropagation();
+	let container = e.target.closest("advent-container");
+	let AdventDoor = customElements.get("advent-door");
+	AdventDoor.now = () => new Date("2026-12-25T00:00-06:00");
+	for(let door of container.doors) {
+		door.setAttribute("unlock", door.getAttribute("unlock"));
+	}
+	await container.load();
+	let open = container.doors.some(door => !door.open);
+	for(let door of container.doors) {
+		door.toggle(open);
+	}
+});
+</script>
+{%- endif %}

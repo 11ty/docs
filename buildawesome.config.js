@@ -285,7 +285,6 @@ export default async function ($config) {
 
 	if (process.env.NODE_ENV !== "production") {
 		// Skip on local dev
-		$config.ignores.add("src/api/*");
 		$config.ignores.add("src/authors/author-pages.md");
 	}
 
@@ -449,7 +448,7 @@ export default async function ($config) {
 	$config.addPassthroughCopy({
 		"src/js/*.js": "js/",
 		"src/css/type/*": "css/fonts/", // cera round pro
-		"src/api/advent/*": "api/advent/",
+		"src/api/advent/*.{png,svg,jpg}": "api/advent/",
 		"src/_includes/components/throbber.js": "js/throbber.js",
 		"src/_includes/components/throbber.css": "css/throbber.css",
 		"src/_includes/components/possum-mascot.js": "js/possum-mascot.js",
