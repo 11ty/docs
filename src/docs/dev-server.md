@@ -125,6 +125,28 @@ Try out the [`devcert-cli`](https://github.com/davewasmer/devcert-cli) package t
 	{%- youtubeEmbed "ZE5Np95-PeU", "Dev Server CLI (Weekly №14)", "463" -%}
 </div>
 
+### Open a Browser on Start
+
+Using the [`tiny-open` npm package](https://www.npmjs.com/package/tiny-open). [Dev Server #28](https://github.com/11ty/dev-server/issues/28).
+
+{% set codeContent %}
+
+```js
+import open from "tiny-open";
+
+export default (eleventyConfig) => {
+	eleventyConfig.setServerOptions({
+		ready: function (server) {
+				let url = server.getServerUrl("localhost");
+				open(url);
+		}
+	});
+}
+```
+
+{% endset %}
+{% include "snippets/configDefinition.njk" %}
+
 ### `onRequest` for request-time processing
 
 {% addedin "3.0.0-alpha.7" %}{% addedin "Dev Server 2.0.0" %} Use the new `onRequest` object to configure some of your project to use on-request-time processing. The keys in this object represent strings from the [URL Pattern API](https://developer.mozilla.org/en-US/docs/Web/API/URL_Pattern_API).
@@ -187,52 +209,6 @@ export default function($config) {
 
 Access to advanced `chokidar` configuration is available via the [`$config.setChokidarConfig` method (on the Watch and Serve documentation)](/docs/watch-serve/#advanced-chokidar-configuration).
 
-## Swap back to Browsersync {% addedin "2.0.0" %}
+## Swap back to Browsersync
 
-You can swap back to Dev Server using the `setServerOptions` configuration API and the [`@11ty/eleventy-server-browsersync` package](https://github.com/11ty/eleventy-server-browsersync).
-
-First, install it:
-
-```bash
-npm install @11ty/eleventy-server-browsersync
-```
-
-Then, enable it in your configuration file:
-
-{% set codeContent %}
-
-```js
-export default function($config) {
-	$config.setServerOptions({
-		module: "@11ty/eleventy-server-browsersync",
-
-		// Default Browsersync options shown:
-		port: 8080,
-		open: false,
-		notify: false,
-		ui: false,
-		ghostMode: false,
-
-		// Opt-out of the Browsersync snippet
-		// snippet: false,
-	});
-};
-```
-
-{% endset %}
-{% include "snippets/configDefinition.njk" %}
-
-View the [full list of Browsersync options](https://browsersync.io/docs/options).
-
-<div class="youtube-related">
-	{%- youtubeEmbed "7hER8HddlhQ", "Fallback to browsersync (Weekly №4)", "235" -%}
-</div>
-
-### `setBrowserSyncConfig`
-
-`$config.setBrowserSyncConfig` was the previous Configuration API method used in versions of Eleventy prior to v2. It was changed to be a no-op in Eleventy v2 (it has no functional purpose).
-
-<!--Check out the previous version docs to learn how to:
-
-* [Override Browsersync server options](https://v1-0-0.11ty.dev/docs/watch-serve/#override-browsersync-server-options)
-* [Opt-out of the Browsersync JavaScript snippet](https://v1-0-0.11ty.dev/docs/watch-serve/#opt-out-of-the-browsersync-javascript-snippet)-->
+Learn how to use [Browsersync with Build Awesome](/docs/server-browsersync/).
