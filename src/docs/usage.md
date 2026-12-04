@@ -155,9 +155,6 @@ Read more about [Configuration files](/docs/config.md).
 # Output a JSON structure (does not write to the file system)
 npx @awesome.me/buildawesome --to=json
 
-# Output a Newline Delimited JSON structure (does not write to the file system)
-npx @awesome.me/buildawesome --to=ndjson
-
 # Default behavior (Output to file system)
 npx @awesome.me/buildawesome --to=fs
 ```
