@@ -8,7 +8,7 @@ eleventyNavigation:
 
 ## Schedule
 
-The [full schedule](https://conf.11ty.dev/#schedule) (localized to your time zone) including all speakers and sessions is now on the web site for your review. We provide convenient Add to Calendar links for the full conference and each individual talk.
+The [full schedule](https://conf.11ty.dev/#schedule) (localized to your time zone) including all speakers and sessions is now on the website for your review. We provide convenient Add to Calendar links for the full conference and each individual talk.
 
 - [The Future of 11ty — Zach Leatherman](https://conf.11ty.dev/2024/the-future-of-11ty/)
 - [Hints &amp; Suggestions (First, Do No Harm) — Miriam Suzanne](https://conf.11ty.dev/2024/hints-and-suggestions-first-do-no-harm/)
