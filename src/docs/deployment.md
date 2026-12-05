@@ -139,6 +139,10 @@ This is a great place to start if you’re not familiar with source control (e.g
   </div>
 </div>
 
+### Build and preview on a VM
+
+[Deploy the Eleventy starter on Weeny Cloud](https://weeny.cloud/deploy/eleventy) to build a Markdown and Nunjucks site on a Linux VM. The starter opens on a private HTTPS URL. Edit its source on the server and redeploy to preview the next version.
+
 ### Edit on the Web
 
 There are some great Web editors popping up that you can use to run and edit Eleventy projects online! Here are some options:
