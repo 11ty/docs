@@ -41,6 +41,12 @@ export default function (eleventyConfig) {
 
 You can also use the new [Preprocessor Configuration API](/docs/config-preprocessors.md) to ignore files.
 
+## Ignore Sources
+
+Each ignore source applies to a different set of features:
+
+{% include "snippets/ignores-comparison.njk" %}
+
 ## Defaults
 
 ### `.gitignore` entries

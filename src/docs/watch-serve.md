@@ -95,6 +95,12 @@ export default function(eleventyConfig) {
 
 The `watchIgnores` Set starts with a default `**/node_modules/**` entry.
 
+### Ignore Sources
+
+Each ignore source applies to a different set of features:
+
+{% include "snippets/ignores-comparison.njk" %}
+
 ## Watch JavaScript Dependencies {% addedin "0.7.0" %}
 
 When in `--watch` mode, Eleventy will spider the dependencies of your [JavaScript Templates](/docs/languages/javascript/) (`.11ty.js`; {% addedin "4.0.0-alpha.11" %}all JavaScript template extensions, e.g. `.11ty.mjs`, `.11ty.ts`, `.server.js`), [JavaScript Data Files](/docs/data-js/) (`.11tydata.js` or `_data/**/*.js`), or Configuration File (usually `eleventy.config.js`) to watch those files too. Files in `node_modules` directories are ignored. This feature is _enabled by default_.

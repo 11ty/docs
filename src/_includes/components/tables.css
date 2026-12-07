@@ -106,6 +106,9 @@ h2 + .table-scroller {
 .table-scroller > table {
 	margin-bottom: 0;
 }
+.table-label-nowrap :is(th, td):first-child {
+	white-space: nowrap;
+}
 
 @media (min-width: 37.5em) {
 	/* 600px */
