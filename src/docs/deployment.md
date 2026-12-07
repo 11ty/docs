@@ -53,6 +53,10 @@ hosts:
     url: https://www.deployhq.com/
     screenshotSize: medium
     description: Git-based deployment platform that runs your Eleventy build on its servers and transfers the <code>_site/</code> output to your own server via SSH/SFTP/FTP (or to S3, Azure Blob, or Rackspace Cloud Files). Supports multiple environments with branch-to-server mapping, config-file injection, atomic releases, one-click rollback, and pre/post deploy hooks.
+  - name: Weeny Cloud
+    url: https://weeny.cloud/recipes/eleventy
+    screenshotSize: medium
+    description: Build your Eleventy source on a Linux VM and serve the generated site over HTTPS.
 classicHosts:
   - name: Vercel CLI
     url: https://vercel.com/cli
@@ -138,10 +142,6 @@ This is a great place to start if you’re not familiar with source control (e.g
 {%- endfor %}
   </div>
 </div>
-
-### Build and preview on a VM
-
-[Deploy the Eleventy starter on Weeny Cloud](https://weeny.cloud/deploy/eleventy) to build a Markdown and Nunjucks site on a Linux VM. The starter opens on a private HTTPS URL. Edit its source on the server and redeploy to preview the next version.
 
 ### Edit on the Web
 
