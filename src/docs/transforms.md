@@ -35,6 +35,23 @@ export default function(eleventyConfig) {
 
 Access to [Eleventy’s `page` variable](/docs/data-eleventy-supplied/#page-variable) (via `this.page`) was added in Eleventy v2.0. For previous versions, [consult the older versions of the docs](https://v1-0-2.11ty.dev/docs/config/#transforms).
 
+### Returning Binary Content
+
+Transforms can return a Node.js [`Buffer`](https://nodejs.org/api/buffer.html), `TypedArray`, or `DataView` instead of a string. This allows a transform to generate binary output such as a PDF. The `content` argument is still the template’s string output; convert the generated binary data to a `Buffer` before returning it.
+
+```js
+export default function (eleventyConfig) {
+	eleventyConfig.addTransform("generate-pdf", async function (content) {
+		if (!(this.page.outputPath || "").endsWith(".pdf")) {
+			return content;
+		}
+
+		const pdf = await generatePdf(content);
+		return Buffer.from(pdf);
+	});
+};
+```
+
 ## Running Transforms Manually
 
 {% addedin "3.0.0-alpha.11" %} The [`renderTransforms` universal filter](/docs/filters/render-transforms/) allows projects to run transforms manually on blocks of arbitrary HTML content.
