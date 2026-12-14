@@ -3,39 +3,39 @@
 ```js jsesm
 import Eleventy from "@11ty/eleventy";
 
-let elev = new Eleventy(".", "_site", {
+let elev = new Eleventy("src", "_site", {
 	// --quiet
 	quietMode: true,
 
-	// --config
-	configPath: ".eleventy.js",
+	// To load a specific configuration file, set configPath.
+	// configPath: ".eleventy.js",
 
 	config: function (eleventyConfig) {
-		// Do some custom Configuration API stuff
-		// Works great with eleventyConfig.addGlobalData
+		eleventyConfig.setIncludesDirectory("includes");
+		eleventyConfig.setDataDirectory("data");
 	},
 });
 
-// Use `write` or `toJSON` or `toNDJSON`
+await elev.write();
 ```
 ```js jscjs
 (async function () {
 	const { Eleventy } = await import("@11ty/eleventy");
 
-	let elev = new Eleventy(".", "_site", {
+	let elev = new Eleventy("src", "_site", {
 		// --quiet
 		quietMode: true,
 
-		// --config
-		configPath: ".eleventy.js",
+		// To load a specific configuration file, set configPath.
+		// configPath: ".eleventy.js",
 
 		config: function (eleventyConfig) {
-			// Do some custom Configuration API stuff
-			// Works great with eleventyConfig.addGlobalData
+			eleventyConfig.setIncludesDirectory("includes");
+			eleventyConfig.setDataDirectory("data");
 		},
 	});
 
-	// Use `write` or `toJSON` or `toNDJSON`
+	await elev.write();
 })();
 ```
 {% endraw %}
