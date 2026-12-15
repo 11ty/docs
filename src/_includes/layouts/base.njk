@@ -60,6 +60,8 @@ let eleventyComputed = {
 
 		<meta name="fediverse:creator" content="@11ty@neighborhood.11ty.dev">
 
+		<link rel="canonical" href="{{ page.url | productionUrl }}">
+
 		<!-- Open Graph -->
 		<meta property="og:type" content="website">
 		<meta property="og:url" content="{{ page.url | productionUrl }}">
