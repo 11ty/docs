@@ -731,6 +731,33 @@ export default {
 
 The title will be [slugified](/docs/filters/slugify/) to be URL-friendly.
 
+### URL transforms
+
+Use `eleventyConfig.addUrlTransform(callback)` when the URL Eleventy reports for a page differs from the file your host serves. Eleventy calls the transform after resolving the permalink, while deriving `page.url`. The callback receives `{ url, urlStem }`: `url` is the normalized page URL before transforms (for example, `/guides/index.html` becomes `/guides/`), and `urlStem` is the URL stem with a trailing `.html` removed (for example, `/guides/setup.html` becomes `/guides/setup`). Return a URL string to change the reported URL, or return `undefined` to leave it alone. The URL also appears on the corresponding item in [collections](/docs/collections/#collection-item-data-structure).
+
+A URL transform does not change `page.outputPath`, create redirects, or configure your host. Use a [permalink](#changing-the-output-location) to change the written file, and configure the host to serve that file at the transformed URL. This API also does not rewrite literal links already written in a template.
+
+For example, let the `guides/setup.html` output file keep its extension on disk but publish it as `/guides/setup` on a host that serves extensionless URLs:
+
+{% set codeContent %}
+
+```js
+export default function(eleventyConfig) {
+	eleventyConfig.addUrlTransform(({ url }) => {
+		if (url.startsWith("/guides/") && url.endsWith(".html")) {
+			return url.slice(0, -".html".length);
+		}
+	});
+};
+```
+
+{% endset %}
+{% set tabIdOverride = "permalink-url-transforms-overview" %}
+{% include "snippets/configDefinition.njk" %}
+{% set tabIdOverride = "" %}
+
+With `permalink: "/guides/setup.html"`, the example reports `page.url` as `/guides/setup`. The default output directory still contains `_site/guides/setup.html`. Pages that do not match the callback keep their original URLs.
+
 ### Mapping one URL to Multiple Files for Internationalization {% addedin "2.0.0-canary.13" %}
 
 _Decouple a page’s primary URL from its permalink._
