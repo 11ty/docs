@@ -217,6 +217,38 @@ export default function (eleventyConfig, pluginOptions) {
 
 Note that plugins run as a second stage after the user’s primary configuration file has executed (to have access to the return object values).
 
+### Reuse filters and shortcodes in a plugin
+
+Use `eleventyConfig.getFilters()` or `eleventyConfig.getShortcodes()` to get an object whose keys are the registered names and whose values are their callback functions. These methods read the universal filter and shortcode registries as they exist when you call them. Paired shortcodes have a separate registry: use `eleventyConfig.getPairedShortcodes()` for those. {% addedin "3.0.0-alpha.15" %}
+
+For example, a plugin can combine a filter and a shortcode that the project registered earlier:
+
+{% set codeContent %}
+
+```js
+function shoutBadgePlugin(eleventyConfig) {
+	const { uppercase } = eleventyConfig.getFilters();
+	const { badge } = eleventyConfig.getShortcodes();
+
+	if (uppercase && badge) {
+		eleventyConfig.addShortcode("shoutBadge", (text) => badge(uppercase(text)));
+	}
+}
+
+export default function (eleventyConfig) {
+	eleventyConfig.addFilter("uppercase", (text) => text.toUpperCase());
+	eleventyConfig.addShortcode("badge", (text) => `[${text}]`);
+	eleventyConfig.addPlugin(shoutBadgePlugin);
+};
+```
+
+{% endset %}
+{% set tabIdOverride = "reuse-filters-shortcodes" %}
+{% include "snippets/configDefinition.njk" %}
+{% set tabIdOverride = "" %}
+
+Calling `shoutBadge` with `"new"` renders `[NEW]`. If you only need one callback by name, use `eleventyConfig.getFilter(name)` or `eleventyConfig.getShortcode(name)` instead.
+
 <details>
 <summary><strong>Advanced Usage: Custom Plugin Arguments</strong></summary>
 
