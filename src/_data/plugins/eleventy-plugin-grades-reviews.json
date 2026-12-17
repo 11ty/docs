@@ -1,0 +1,5 @@
+{
+	"npm": "eleventy-plugin-grades-reviews",
+	"author": "Grades.com",
+	"description": "Shows Google reviews and reviews from other sites with a Grades.com review widget, using a gradesReviews shortcode."
+}
