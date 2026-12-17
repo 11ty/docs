@@ -1,3 +1,4 @@
+import fs from "node:fs";
 import { fileURLToPath } from "node:url";
 import memoize from "memoize";
 import { DateTime } from "luxon";
@@ -280,6 +281,14 @@ export default async function ($config) {
 		// Skip on local dev
 		$config.ignores.add("src/api/*");
 		$config.ignores.add("src/authors/author-pages.md");
+
+		let { date } = JSON.parse(fs.readFileSync("config/pageAuthorsImported.json", "utf8"));
+		let days = Math.floor((Date.now() - Date.parse(date)) / (1000 * 60 * 60 * 24));
+		if (days >= 14) {
+			console.warn(
+				`[11ty/website] Page contributors were last imported ${days} days ago. Run \`GITHUB_TOKEN=$(gh auth token) npm run get-page-authors\` to refresh them (token optional, but recommended for speed).`,
+			);
+		}
 	}
 
 	$config.setServerOptions({

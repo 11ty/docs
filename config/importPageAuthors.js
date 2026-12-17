@@ -1,3 +1,4 @@
+import fs from "node:fs";
 import { glob } from "tinyglobby";
 import { Importer } from "@11ty/import";
 
@@ -24,4 +25,10 @@ importer.logResults();
 
 if (importer.isIncomplete()) {
 	process.exitCode = 1;
+} else {
+	// Read by the dev build to warn when the contributor data goes stale
+	fs.writeFileSync(
+		"config/pageAuthorsImported.json",
+		JSON.stringify({ date: new Date().toISOString() }, null, "\t") + "\n",
+	);
 }
