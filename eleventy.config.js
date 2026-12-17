@@ -31,7 +31,6 @@ import feedPlugin from "./config/feedPlugin.js";
 import sidebarPlugin from "./config/sidebarPlugin.js";
 import syntaxHighlightPlugin from "./config/syntaxHighlightPlugin.js";
 import tabsPlugin, { codeTitleHtml } from "./config/tabsPlugin.js";
-import hiddenAuthors from "./config/hiddenAuthors.js";
 
 // Load .env if present (absent in production).
 try {
@@ -850,11 +849,7 @@ export default async function ($config) {
 
 		return authors.filter((author) => {
 			// Only the api import route has a login (and therefore an avatar)
-			return (
-				author?.url?.startsWith("https://github.com/") &&
-				!author.name.endsWith("[bot]") &&
-				!hiddenAuthors.has(author.name)
-			);
+			return author?.url?.startsWith("https://github.com/") && !author.name.endsWith("[bot]");
 		});
 	});
 
