@@ -125,6 +125,36 @@ Try out the [`devcert-cli`](https://github.com/davewasmer/devcert-cli) package t
 	{%- youtubeEmbed "ZE5Np95-PeU", "Dev Server CLI (Weekly №14)", "463" -%}
 </div>
 
+### `domDiff` and client-side JavaScript
+
+When you save the template for the page you have open, the dev server updates it in place instead of doing a full page reload. In-place updates do _not_ re-run `<script>` elements or fire `load` and `DOMContentLoaded` again. Anything your client-side JavaScript changed is put back to match the new HTML (e.g. a `dark` class added to `<html>` is removed). [Dev Server #7](https://github.com/11ty/dev-server/issues/7).
+
+Disable `domDiff` to use a full page reload instead:
+
+{% set codeContent %}
+
+```js
+export default function(eleventyConfig) {
+	eleventyConfig.setServerOptions({
+		domDiff: false,
+	});
+};
+```
+
+{% endset %}
+{% include "snippets/configDefinition.njk" %}
+
+You still get a full page reload when:
+
+1. You save a layout or a different template
+2. You add a `<script>` element or change the contents of one
+
+{% addedin "Dev Server 3.0.0" %} In-place updates only apply the HTML you changed, so changes made by your client-side JavaScript are kept. Saving a layout also updates the page in place, and saving a different template leaves the page alone. If you edit an element that your JavaScript also changes, your edit can overwrite those changes. Add `data-buildawesome-preserve` to that element to leave it (and its children) alone during in-place updates:
+
+```html
+<div data-buildawesome-preserve><!-- client-rendered content --></div>
+```
+
 ### Open a Browser on Start
 
 Using the [`tiny-open` npm package](https://www.npmjs.com/package/tiny-open). [Dev Server #28](https://github.com/11ty/dev-server/issues/28).
