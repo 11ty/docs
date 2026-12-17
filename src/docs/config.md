@@ -51,6 +51,24 @@ The first configuration file found is used. The others are ignored.
 
 ## Directories
 
+### Reading Directory Paths {% addedin "3.0.0" %}
+
+Use `eleventyConfig.directories` to read the directory paths used by Eleventy. The `input`, `includes`, `data`, and `output` properties are normalized paths relative to the project root. The `layouts` property is `undefined` unless a separate layouts directory is configured.
+
+To change a directory, use the configuration methods below rather than assigning to these properties. Read the paths in an `eleventy.before` callback if you need the final values after configuration has been applied.
+
+```js
+export default function (eleventyConfig) {
+  eleventyConfig.setInputDirectory("src");
+
+  eleventyConfig.on("eleventy.before", () => {
+    console.log(eleventyConfig.directories.includes); // ./src/_includes/
+  });
+}
+```
+
+In templates, see [`eleventy.directories`](/docs/data-eleventy-supplied/#eleventy-variable).
+
 ### Input Directory
 
 Controls the top level directory/file/glob that we’ll use to look for templates.
