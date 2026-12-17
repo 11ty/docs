@@ -84,6 +84,8 @@ npx --node-options=--inspect-brk=127.0.0.1:9229 @11ty/eleventy --dryrun
 
 Open `chrome://inspect` in Chrome and choose **inspect** for the Node.js process under **Remote Target**. If the process is not listed, use **Configure…** to add `localhost:9229`. The process pauses before running your code; resume it in DevTools to reach your breakpoint.
 
+To debug without a browser, run `node inspect 127.0.0.1:9229` in another terminal on the same machine. Type `cont` at the `debug>` prompt to reach your breakpoint. Use this workflow locally rather than in an unattended CI build, where `--inspect-brk` waits for a debugger.
+
 `--dryrun` runs the build without writing output files. Keep the inspector bound to your local machine. See the [Node.js debugging guide](https://nodejs.org/en/learn/getting-started/debugging) for other debugger clients.
 
 ## Debug individual variables
