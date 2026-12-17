@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "292a9130b3208c312409f1526668675a98d7ed46",
-			"url": "https://github.com/11ty/docs/commit/292a9130b3208c312409f1526668675a98d7ed46",
+			"id": "194603107a667dafe62f087c9e73d5e8b18f6c15",
+			"url": "https://github.com/11ty/docs/commit/194603107a667dafe62f087c9e73d5e8b18f6c15",
 			"author": {
-				"name": "adamwolf",
-				"url": "https://github.com/adamwolf",
-				"avatarUrl": "/img/docs-avatars/35681-h9jyRNmbSh09.jpeg"
+				"name": "zachleat",
+				"url": "https://github.com/zachleat",
+				"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
 			},
-			"date": "2026-01-19T18:46:01.000Z",
-			"message": "Add missing \"must\"",
+			"date": "2026-12-04T17:51:11.000Z",
+			"message": "Style change \"web site\" to website",
 			"via": "git"
 		}
 	],

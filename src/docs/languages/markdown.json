@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "f43a1ef3938a53c87580d7f3d48a387f9a7a4417",
-			"url": "https://github.com/11ty/docs/commit/f43a1ef3938a53c87580d7f3d48a387f9a7a4417",
+			"id": "2ca686f567c8f9da911819d14dbc94f0d2fc9fbd",
+			"url": "https://github.com/11ty/docs/commit/2ca686f567c8f9da911819d14dbc94f0d2fc9fbd",
 			"author": {
-				"name": "tmcw",
-				"url": "https://github.com/tmcw",
-				"avatarUrl": "/img/docs-avatars/32314-BWvl9mNPWtbN.jpeg"
+				"name": "zachleat",
+				"url": "https://github.com/zachleat",
+				"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
 			},
-			"date": "2026-01-29T01:37:16.000Z",
-			"message": "Write markdown documentation page intro",
+			"date": "2026-11-14T22:06:15.000Z",
+			"message": "Simplification to tab snippets",
 			"via": "git"
 		}
 	],

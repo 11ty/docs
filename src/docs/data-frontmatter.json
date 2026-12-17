@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "5de94940cc209d4a4089d087dfe8a1580e0d41f0",
-			"url": "https://github.com/11ty/docs/commit/5de94940cc209d4a4089d087dfe8a1580e0d41f0",
+			"id": "2ca686f567c8f9da911819d14dbc94f0d2fc9fbd",
+			"url": "https://github.com/11ty/docs/commit/2ca686f567c8f9da911819d14dbc94f0d2fc9fbd",
 			"author": {
 				"name": "zachleat",
 				"url": "https://github.com/zachleat",
 				"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
 			},
-			"date": "2026-03-25T18:50:37.000Z",
-			"message": "Copy improvements to JS front matter",
+			"date": "2026-11-14T22:06:15.000Z",
+			"message": "Simplification to tab snippets",
 			"via": "git"
 		}
 	],

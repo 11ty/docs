@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "9ddeb837018656f06ea4adffe2f5f1a8cbcaae69",
-			"url": "https://github.com/11ty/docs/commit/9ddeb837018656f06ea4adffe2f5f1a8cbcaae69",
+			"id": "f9b6e3f94d011445c09dc8a382a644dbb0596627",
+			"url": "https://github.com/11ty/docs/commit/f9b6e3f94d011445c09dc8a382a644dbb0596627",
 			"author": {
 				"name": "zachleat",
 				"url": "https://github.com/zachleat",
 				"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
 			},
-			"date": "2025-03-27T16:32:03.000Z",
-			"message": "Current status",
+			"date": "2026-11-13T15:17:33.000Z",
+			"message": "Big giant Prettier format output #1651",
 			"via": "git"
 		}
 	],

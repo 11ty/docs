@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "b66bafe8867851cec9a754b7c031822756bdeaa5",
-			"url": "https://github.com/11ty/docs/commit/b66bafe8867851cec9a754b7c031822756bdeaa5",
+			"id": "70413b499112bfdeb3ef5113669b65c960c37709",
+			"url": "https://github.com/11ty/docs/commit/70413b499112bfdeb3ef5113669b65c960c37709",
 			"author": {
 				"name": "zachleat",
 				"url": "https://github.com/zachleat",
 				"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
 			},
-			"date": "2026-10-13T21:26:05.000Z",
-			"message": "New incremental fixes coming to v4.0.0-alpha.11",
+			"date": "2026-12-07T22:33:02.000Z",
+			"message": "Docs comparing ignore sources",
 			"via": "git"
 		}
 	],

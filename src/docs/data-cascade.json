@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "a2994f5f03237e30e7a010c6dc42a10af8dd83ff",
-			"url": "https://github.com/11ty/docs/commit/a2994f5f03237e30e7a010c6dc42a10af8dd83ff",
+			"id": "2ca686f567c8f9da911819d14dbc94f0d2fc9fbd",
+			"url": "https://github.com/11ty/docs/commit/2ca686f567c8f9da911819d14dbc94f0d2fc9fbd",
 			"author": {
 				"name": "zachleat",
 				"url": "https://github.com/zachleat",
 				"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
 			},
-			"date": "2025-10-24T14:12:24.000Z",
-			"message": "Docs for https://github.com/11ty/eleventy/issues/3937",
+			"date": "2026-11-14T22:06:15.000Z",
+			"message": "Simplification to tab snippets",
 			"via": "git"
 		}
 	],

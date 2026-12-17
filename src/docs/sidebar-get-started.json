@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "feaa42bad71c1c3b185841fc7bed2738822ad312",
-			"url": "https://github.com/11ty/docs/commit/feaa42bad71c1c3b185841fc7bed2738822ad312",
+			"id": "8856ef5d6d3cbab2c345097a5f46e3e2dce18151",
+			"url": "https://github.com/11ty/docs/commit/8856ef5d6d3cbab2c345097a5f46e3e2dce18151",
 			"author": {
 				"name": "zachleat",
 				"url": "https://github.com/zachleat",
 				"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
 			},
-			"date": "2025-04-15T16:51:25.000Z",
-			"message": "Minor tweaks to page hierarchy",
+			"date": "2026-11-13T23:24:02.000Z",
+			"message": "Fix prettier regressions in #1651",
 			"via": "git"
 		}
 	],

@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "f4e8ec4eb911c0be04f3e2cd5fc2a721f5f54606",
-			"url": "https://github.com/11ty/docs/commit/f4e8ec4eb911c0be04f3e2cd5fc2a721f5f54606",
+			"id": "e9972d2583939c98fc4717c93fd90200444736af",
+			"url": "https://github.com/11ty/docs/commit/e9972d2583939c98fc4717c93fd90200444736af",
 			"author": {
-				"name": "zachleat",
-				"url": "https://github.com/zachleat",
-				"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
+				"name": "deining",
+				"url": "https://github.com/deining",
+				"avatarUrl": "/img/docs-avatars/18169566-BW6ZbhTe4D7n.png"
 			},
-			"date": "2025-06-10T20:54:27.000Z",
-			"message": "Adding docs for bundleHtmlContentFromSelector",
+			"date": "2026-11-23T17:27:23.000Z",
+			"message": "Various improvements (#2410)",
 			"via": "git"
 		}
 	],
@@ -18,6 +18,11 @@
 			"name": "zachleat",
 			"url": "https://github.com/zachleat",
 			"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
+		},
+		{
+			"name": "deining",
+			"url": "https://github.com/deining",
+			"avatarUrl": "/img/docs-avatars/18169566-BW6ZbhTe4D7n.png"
 		}
 	]
 }

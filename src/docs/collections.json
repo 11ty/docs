@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "e6a729d8c6f944c172852e4ef8cd6eee45c88b49",
-			"url": "https://github.com/11ty/docs/commit/e6a729d8c6f944c172852e4ef8cd6eee45c88b49",
+			"id": "2ca686f567c8f9da911819d14dbc94f0d2fc9fbd",
+			"url": "https://github.com/11ty/docs/commit/2ca686f567c8f9da911819d14dbc94f0d2fc9fbd",
 			"author": {
 				"name": "zachleat",
 				"url": "https://github.com/zachleat",
 				"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
 			},
-			"date": "2025-10-29T16:02:57.000Z",
-			"message": "info blocks cleanup",
+			"date": "2026-11-14T22:06:15.000Z",
+			"message": "Simplification to tab snippets",
 			"via": "git"
 		}
 	],

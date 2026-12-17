@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "6a586156868c23128fdb87ecaa318ebbfab3458f",
-			"url": "https://github.com/11ty/docs/commit/6a586156868c23128fdb87ecaa318ebbfab3458f",
+			"id": "e9972d2583939c98fc4717c93fd90200444736af",
+			"url": "https://github.com/11ty/docs/commit/e9972d2583939c98fc4717c93fd90200444736af",
 			"author": {
-				"name": "zachleat",
-				"url": "https://github.com/zachleat",
-				"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
+				"name": "deining",
+				"url": "https://github.com/deining",
+				"avatarUrl": "/img/docs-avatars/18169566-BW6ZbhTe4D7n.png"
 			},
-			"date": "2026-11-10T23:35:46.000Z",
-			"message": "Adds a table of contents sidebar",
+			"date": "2026-11-23T17:27:23.000Z",
+			"message": "Various improvements (#2410)",
 			"via": "git"
 		}
 	],
@@ -28,6 +28,11 @@
 			"name": "shaftoe",
 			"url": "https://github.com/shaftoe",
 			"avatarUrl": "/img/docs-avatars/281389-CLbbADKNETwH.jpeg"
+		},
+		{
+			"name": "deining",
+			"url": "https://github.com/deining",
+			"avatarUrl": "/img/docs-avatars/18169566-BW6ZbhTe4D7n.png"
 		}
 	]
 }

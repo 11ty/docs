@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "8bf4c8e25d7f506cfd3afc8e9acef70c2718d63a",
-			"url": "https://github.com/11ty/docs/commit/8bf4c8e25d7f506cfd3afc8e9acef70c2718d63a",
+			"id": "194603107a667dafe62f087c9e73d5e8b18f6c15",
+			"url": "https://github.com/11ty/docs/commit/194603107a667dafe62f087c9e73d5e8b18f6c15",
 			"author": {
-				"name": "eknathdj",
-				"url": "https://github.com/eknathdj",
-				"avatarUrl": "/img/docs-avatars/180817810-vz3YPPwIe30H.png"
+				"name": "zachleat",
+				"url": "https://github.com/zachleat",
+				"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
 			},
-			"date": "2026-08-27T17:37:59.000Z",
-			"message": "docs: remove duplicated words in RSS plugin and glossary pages (#2356)",
+			"date": "2026-12-04T17:51:11.000Z",
+			"message": "Style change \"web site\" to website",
 			"via": "git"
 		}
 	],

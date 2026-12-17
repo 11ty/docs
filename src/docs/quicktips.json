@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "9ddeb837018656f06ea4adffe2f5f1a8cbcaae69",
-			"url": "https://github.com/11ty/docs/commit/9ddeb837018656f06ea4adffe2f5f1a8cbcaae69",
+			"id": "2623d016609c22dd55977d5b753956f241579dd0",
+			"url": "https://github.com/11ty/docs/commit/2623d016609c22dd55977d5b753956f241579dd0",
 			"author": {
 				"name": "zachleat",
 				"url": "https://github.com/zachleat",
 				"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
 			},
-			"date": "2025-03-27T16:32:03.000Z",
-			"message": "Current status",
+			"date": "2026-11-12T16:57:15.000Z",
+			"message": "Huge nav fixes, moves a few content pieces on the home page around",
 			"via": "git"
 		}
 	],

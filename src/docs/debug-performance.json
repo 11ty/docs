@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "7c0cace265fb22249533f4c6ded9ee9c2404490c",
-			"url": "https://github.com/11ty/docs/commit/7c0cace265fb22249533f4c6ded9ee9c2404490c",
+			"id": "194603107a667dafe62f087c9e73d5e8b18f6c15",
+			"url": "https://github.com/11ty/docs/commit/194603107a667dafe62f087c9e73d5e8b18f6c15",
 			"author": {
 				"name": "zachleat",
 				"url": "https://github.com/zachleat",
 				"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
 			},
-			"date": "2025-10-23T20:07:21.000Z",
-			"message": "Minor copy tweaks for build performance",
+			"date": "2026-12-04T17:51:11.000Z",
+			"message": "Style change \"web site\" to website",
 			"via": "git"
 		}
 	],

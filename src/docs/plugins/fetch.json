@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "996a9777eae3a6b8b8cf6511553d0a8674112ddb",
-			"url": "https://github.com/11ty/docs/commit/996a9777eae3a6b8b8cf6511553d0a8674112ddb",
+			"id": "e9972d2583939c98fc4717c93fd90200444736af",
+			"url": "https://github.com/11ty/docs/commit/e9972d2583939c98fc4717c93fd90200444736af",
 			"author": {
-				"name": "zachleat",
-				"url": "https://github.com/zachleat",
-				"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
+				"name": "deining",
+				"url": "https://github.com/deining",
+				"avatarUrl": "/img/docs-avatars/18169566-BW6ZbhTe4D7n.png"
 			},
-			"date": "2025-10-15T21:59:10.000Z",
-			"message": "Add wa-copy-button",
+			"date": "2026-11-23T17:27:23.000Z",
+			"message": "Various improvements (#2410)",
 			"via": "git"
 		}
 	],
@@ -33,6 +33,11 @@
 			"name": "pupismyname",
 			"url": "https://github.com/pupismyname",
 			"avatarUrl": "/img/docs-avatars/1458402-jFVFwqvdUT6t.png"
+		},
+		{
+			"name": "deining",
+			"url": "https://github.com/deining",
+			"avatarUrl": "/img/docs-avatars/18169566-BW6ZbhTe4D7n.png"
 		}
 	]
 }

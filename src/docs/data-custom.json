@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "f6ca182812d9f339c689cabdb2b911923e5ff7d6",
-			"url": "https://github.com/11ty/docs/commit/f6ca182812d9f339c689cabdb2b911923e5ff7d6",
+			"id": "2ca686f567c8f9da911819d14dbc94f0d2fc9fbd",
+			"url": "https://github.com/11ty/docs/commit/2ca686f567c8f9da911819d14dbc94f0d2fc9fbd",
 			"author": {
-				"name": "tbodt",
-				"url": "https://github.com/tbodt",
-				"avatarUrl": "/img/docs-avatars/5678977-OKMyK9woZ30c.jpeg"
+				"name": "zachleat",
+				"url": "https://github.com/zachleat",
+				"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
 			},
-			"date": "2026-07-21T18:59:53.000Z",
-			"message": "Don't suggest parsing YAML by returning {} (#2337)",
+			"date": "2026-11-14T22:06:15.000Z",
+			"message": "Simplification to tab snippets",
 			"via": "git"
 		}
 	],

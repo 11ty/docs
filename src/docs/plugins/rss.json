@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "5f9c410e9e6d0d25183f15eb8ea97218c8a8f47c",
-			"url": "https://github.com/11ty/docs/commit/5f9c410e9e6d0d25183f15eb8ea97218c8a8f47c",
+			"id": "2ca686f567c8f9da911819d14dbc94f0d2fc9fbd",
+			"url": "https://github.com/11ty/docs/commit/2ca686f567c8f9da911819d14dbc94f0d2fc9fbd",
 			"author": {
-				"name": "crystalsolenoid",
-				"url": "https://github.com/crystalsolenoid",
-				"avatarUrl": "/img/docs-avatars/8132415-BUXZDkH5fPev.png"
+				"name": "zachleat",
+				"url": "https://github.com/zachleat",
+				"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
 			},
-			"date": "2026-10-14T16:04:12.000Z",
-			"message": "Reset layout data in rss.md example (#1626)",
+			"date": "2026-11-14T22:06:15.000Z",
+			"message": "Simplification to tab snippets",
 			"via": "git"
 		}
 	],

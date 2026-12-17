@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "32d35bd178b0fc0e3f72e165f43777756025ee54",
-			"url": "https://github.com/11ty/docs/commit/32d35bd178b0fc0e3f72e165f43777756025ee54",
+			"id": "3ec048941afdb93dea9b528a4f2cb0a345285e83",
+			"url": "https://github.com/11ty/docs/commit/3ec048941afdb93dea9b528a4f2cb0a345285e83",
 			"author": {
 				"name": "zachleat",
 				"url": "https://github.com/zachleat",
 				"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
 			},
-			"date": "2025-03-27T22:31:50.000Z",
-			"message": "Item organization",
+			"date": "2026-11-12T21:12:54.000Z",
+			"message": "Sidebar nav alignment, logo marquee",
 			"via": "git"
 		}
 	],

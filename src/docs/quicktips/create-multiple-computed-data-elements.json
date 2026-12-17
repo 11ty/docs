@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "95fdeaf9159b8bca92bab673648f23b0d29cc42a",
-			"url": "https://github.com/11ty/docs/commit/95fdeaf9159b8bca92bab673648f23b0d29cc42a",
+			"id": "2ca686f567c8f9da911819d14dbc94f0d2fc9fbd",
+			"url": "https://github.com/11ty/docs/commit/2ca686f567c8f9da911819d14dbc94f0d2fc9fbd",
 			"author": {
 				"name": "zachleat",
 				"url": "https://github.com/zachleat",
 				"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
 			},
-			"date": "2024-09-25T20:09:29.000Z",
-			"message": "Use configDefinition in more places https://github.com/11ty/eleventy/issues/836",
+			"date": "2026-11-14T22:06:15.000Z",
+			"message": "Simplification to tab snippets",
 			"via": "git"
 		}
 	],

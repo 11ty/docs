@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "170b059e57515a0be5d17daf9d2693697706d325",
-			"url": "https://github.com/11ty/docs/commit/170b059e57515a0be5d17daf9d2693697706d325",
+			"id": "e9972d2583939c98fc4717c93fd90200444736af",
+			"url": "https://github.com/11ty/docs/commit/e9972d2583939c98fc4717c93fd90200444736af",
 			"author": {
-				"name": "Sparragus",
-				"url": "https://github.com/Sparragus",
-				"avatarUrl": "/img/docs-avatars/80982-o8GtVl5TtSTI.png"
+				"name": "deining",
+				"url": "https://github.com/deining",
+				"avatarUrl": "/img/docs-avatars/18169566-BW6ZbhTe4D7n.png"
 			},
-			"date": "2026-10-14T18:16:24.000Z",
-			"message": "Fix import path of TypeScript type definitions for the config (#1881)",
+			"date": "2026-11-23T17:27:23.000Z",
+			"message": "Various improvements (#2410)",
 			"via": "git"
 		}
 	],
@@ -47,7 +47,7 @@
 		{
 			"name": "genesis-writing",
 			"url": "https://github.com/genesis-writing",
-			"avatarUrl": "/img/docs-avatars/93626701-f4XlOeAfH9oQ.jpeg"
+			"avatarUrl": "/img/docs-avatars/93626701-f4XlOeAfH9oQ.png"
 		},
 		{
 			"name": "SatvikMishra08",
@@ -58,6 +58,11 @@
 			"name": "Sparragus",
 			"url": "https://github.com/Sparragus",
 			"avatarUrl": "/img/docs-avatars/80982-o8GtVl5TtSTI.png"
+		},
+		{
+			"name": "deining",
+			"url": "https://github.com/deining",
+			"avatarUrl": "/img/docs-avatars/18169566-BW6ZbhTe4D7n.png"
 		}
 	]
 }
