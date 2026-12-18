@@ -27,6 +27,7 @@ There are a few different ways to [shape your configuration file](/docs/config-s
 
 - Add [Filters](/docs/filters/).
 - Add [Shortcodes](/docs/shortcodes/).
+- Enumerate configured [filters](/docs/filters/) or [shortcodes](/docs/shortcodes/) with `getFilters()` or `getShortcodes()`. See [Reuse filters and shortcodes in a plugin](/docs/create-plugin/#reuse-filters-and-shortcodes-in-a-plugin).
 - Add [Custom Tags](/docs/custom-tags/).
 - Add [JavaScript Template Functions](/docs/languages/javascript/#java-script-template-functions) {% addedin "0.7.0" %}
 - Add custom [Collections](/docs/collections/) and use [Advanced Collection Filtering and Sorting](/docs/collections/#advanced-custom-filtering-and-sorting).
