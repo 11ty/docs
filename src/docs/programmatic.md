@@ -53,4 +53,14 @@ The third argument to Eleventy is an options object.
 
 _(This documentation section is a work in progress but [you’re welcome to dig into the `Eleventy` class source code in `{% latestVersion versions, config %}` to learn more](https://github.com/11ty/eleventy/blob/{% latestVersion versions, config %}/src/Eleventy.js))_
 
+The `config` callback receives the [Configuration API](/docs/config/).
+For example, call `setIncludesDirectory` and `setDataDirectory` to use
+`src/includes` and `src/data` on Eleventy 3 or later. Pass paths relative to
+your input directory (`src`), not the directory containing the Node script.
+
 {% include "snippets/programmatic/fullopts.njk" %}
+
+Call Configuration API methods inside the callback rather than returning a
+configuration object: Eleventy does not apply objects returned by this
+callback. To use the [configuration file’s object syntax](/docs/config-shapes/),
+put the settings in a configuration file and pass its path with `configPath`.
