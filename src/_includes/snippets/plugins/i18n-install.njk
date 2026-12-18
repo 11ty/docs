@@ -4,15 +4,15 @@
 import { I18nPlugin } from "@11ty/eleventy";
 
 export default function (eleventyConfig) {
-	eleventyConfig.addPlugin(I18nPlugin);
+	eleventyConfig.addPlugin(I18nPlugin, { defaultLanguage: "en" });
 }
 ```
 ```js jscjs
 module.exports = async function (eleventyConfig) {
 	const { I18nPlugin } = await import("@11ty/eleventy");
 
-	eleventyConfig.addPlugin(I18nPlugin);
-}
+	eleventyConfig.addPlugin(I18nPlugin, { defaultLanguage: "en" });
+};
 ```
 {% endraw %}
 {% endtabs %}
