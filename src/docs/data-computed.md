@@ -110,6 +110,31 @@ export default {
 {% endset %}
 {% include "snippets/esmCjsTabs.njk" %}
 
+### Calling a filter from computed data
+
+Use a regular `function` to call [universal filters](/docs/filters/) or [shortcodes](/docs/shortcodes/) through `this`. An arrow function keeps `this` from the surrounding scope, so it cannot access the helpers Eleventy supplies to the computed callback.
+
+For example, use the built-in [`slugify` filter](/docs/filters/slugify/) in a directory data file:
+
+<div class="codetitle codetitle-right-md">posts/posts.11tydata.js</div>
+
+{% set codeContent %}
+
+```js
+export default {
+	eleventyComputed: {
+		postSlug: function (data) {
+			return this.slugify(data.title);
+		},
+	},
+};
+```
+
+{% endset %}
+{% include "snippets/esmCjsTabs.njk" %}
+
+A template in `posts/` with `title: Hello World` now has a `postSlug` value of `hello-world`.
+
 ## Using a Template String
 
 If you want to use eleventyComputed in YAML front matter, you can use the template syntax string that matches the syntax of the template.
