@@ -76,6 +76,10 @@ classicHosts:
   - name: Tiiny Host
     url: https://tiiny.host
     screenshotSize: medium
+  - name: BrewPage
+    url: https://brewpage.app/
+    screenshotSize: medium
+    description: Upload a ZIP of the <code>_site</code> folder and get a link, no account needed. Hosting is temporary (you set how long the site stays up), so it suits previews and demos.
 webides:
   - name: Stackblitz
     url: https://stackblitz.com/
