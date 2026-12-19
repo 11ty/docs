@@ -1,8 +1,8 @@
 {
-	"url": "https://github.com/buildawesome-one/examples",
-	"name": "All-in-One Examples",
-	"description": "Example starters showcasing Build Awesome One kit for: [1] Multisite Starter [2] Blades / Pico CSS [3] Bootstrap [4] Web Awesome [5] Sveltia CMS [6] Liquid Templates [7] Tailwind Starter [8] OG Images Starter.",
-	"author": "buildawesome-one",
-	"demo": "https://pico-blades.buildawesome.one/",
+	"url": "https://github.com/open-sveti/one-examples",
+	"name": "4-in-One Examples",
+	"description": "Example starters showcasing Build Awesome ➀ne kit for: [1] Blades CSS (default) [2] Bootstrap [3] Web Awesome [4] Tailwind.",
+	"author": "open-sveti",
+	"demo": "https://examples.buildawesome.one/",
 	"npmStartScript": "start"
 }

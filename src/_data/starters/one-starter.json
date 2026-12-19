@@ -1,8 +1,8 @@
 {
-	"url": "https://github.com/buildawesome-one/starter",
+	"url": "https://github.com/open-sveti/one-starter",
 	"name": "One Starter",
-	"description": "Best content-first micro-starter powered by Build Awesome One kit and Blades CSS — perfect for blogs, docs, landing pages, or anything content-driven.",
-	"author": "buildawesome-one",
+	"description": "One of the smallest and easiest to maintain starters for Build Awesome (11ty) — perfect for blogs, docs, landing pages, digital gardens, or anything content-driven.",
+	"author": "open-sveti",
 	"demo": "https://starter.buildawesome.one/",
 	"npmStartScript": "start"
 }
