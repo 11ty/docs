@@ -1,0 +1,5 @@
+{
+	"npm": "eleventy-plugin-hitsteps",
+	"author": "Hitsteps",
+	"description": "Hitsteps web analytics plugin for Eleventy. Adds the Hitsteps tracking loader (SPA-aware) to every HTML page with one option."
+}
