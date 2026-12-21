@@ -11,6 +11,8 @@ let importer = new Importer();
 importer.setDryRun(true);
 importer.setAssetReferenceType("disabled");
 importer.setCacheDuration("12h"); // note that cache is persisted on CI server
+// The `github` source authenticates with `GITHUB_TOKEN`
+process.env.GITHUB_TOKEN ??= process.env.GITHUB_READ_TOKEN;
 
 // The Eleventy Activity Feed
 importer.addSource("youtubeUser", {
@@ -44,9 +46,10 @@ let githubOrgRepos = await Fetch(`https://api.github.com/orgs/11ty/repos?per_pag
 
 for (let repository of githubOrgRepos) {
 	if (repository.visibility === "public") {
-		importer.addSource("atom", {
+		// The releases Atom feed has only edit dates, the API has publish dates
+		importer.addSource("github", {
 			label: `GitHub Releases [${repository.full_name}]`,
-			url: `https://github.com/${repository.full_name}/releases.atom`,
+			url: repository.full_name,
 		});
 	}
 }
@@ -54,10 +57,10 @@ for (let repository of githubOrgRepos) {
 let entries = await importer.getEntries({ contentType: "html" });
 
 let filtered = entries.filter((entry) => {
-	// GitHub’s releases feed lists bare tags (no release notes) with this placeholder content
+	// Skip draft releases and releases without notes
 	if (
 		entry.sourceLabel.startsWith("GitHub Releases [") &&
-		(entry.content || "").trim() === "No content."
+		(entry.status === "draft" || !(entry.content || "").trim())
 	) {
 		return false;
 	}
