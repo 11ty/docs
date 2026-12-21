@@ -1,0 +1,8 @@
+{
+	"url": "https://github.com/open-sveti/one-starter",
+	"name": "One Starter",
+	"description": "One of the smallest and easiest to maintain starters for Build Awesome (11ty) — perfect for blogs, docs, landing pages, digital gardens, or anything content-driven.",
+	"author": "open-sveti",
+	"demo": "https://starter.buildawesome.one/",
+	"npmStartScript": "start"
+}

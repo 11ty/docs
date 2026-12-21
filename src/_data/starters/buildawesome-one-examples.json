@@ -1,0 +1,8 @@
+{
+	"url": "https://github.com/open-sveti/one-examples",
+	"name": "4-in-One Examples",
+	"description": "Example starters showcasing Build Awesome ➀ne kit for: [1] Blades CSS (default) [2] Bootstrap [3] Web Awesome [4] Tailwind.",
+	"author": "open-sveti",
+	"demo": "https://examples.buildawesome.one/",
+	"npmStartScript": "start"
+}
