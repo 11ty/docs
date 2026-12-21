@@ -1,3 +1,4 @@
+import fs from "node:fs";
 import { fileURLToPath } from "node:url";
 import memoize from "memoize";
 import { DateTime } from "luxon";
@@ -37,7 +38,6 @@ import feedPlugin from "./config/feedPlugin.js";
 import sidebarPlugin from "./config/sidebarPlugin.js";
 import syntaxHighlightPlugin from "./config/syntaxHighlightPlugin.js";
 import tabsPlugin, { codeTitleHtml } from "./config/tabsPlugin.js";
-import hiddenAuthors from "./config/hiddenAuthors.js";
 
 // Load .env if present (absent in production).
 try {
@@ -286,6 +286,14 @@ export default async function ($config) {
 	if (process.env.NODE_ENV !== "production") {
 		// Skip on local dev
 		$config.ignores.add("src/authors/author-pages.md");
+
+		let { date } = JSON.parse(fs.readFileSync("config/pageAuthorsImported.json", "utf8"));
+		let days = Math.floor((Date.now() - Date.parse(date)) / (1000 * 60 * 60 * 24));
+		if (days >= 14) {
+			console.warn(
+				`[11ty/website] Page contributors were last imported ${days} days ago. Run \`GITHUB_TOKEN=$(gh auth token) npm run get-page-authors\` to refresh them (token optional, but recommended for speed).`,
+			);
+		}
 	}
 
 	$config.setServerOptions({
@@ -852,11 +860,7 @@ export default async function ($config) {
 
 		return authors.filter((author) => {
 			// Only the api import route has a login (and therefore an avatar)
-			return (
-				author?.url?.startsWith("https://github.com/") &&
-				!author.name.endsWith("[bot]") &&
-				!hiddenAuthors.has(author.name)
-			);
+			return author?.url?.startsWith("https://github.com/") && !author.name.endsWith("[bot]");
 		});
 	});
 

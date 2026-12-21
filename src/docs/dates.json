@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "d85ca0a424fb3d1de4e8a4ace14e4ebb4a5f6883",
-			"url": "https://github.com/11ty/docs/commit/d85ca0a424fb3d1de4e8a4ace14e4ebb4a5f6883",
+			"id": "7fc1c36fde684abed56ecaf1ba08baf0dcea7ecd",
+			"url": "https://github.com/11ty/docs/commit/7fc1c36fde684abed56ecaf1ba08baf0dcea7ecd",
 			"author": {
-				"name": "zachleat",
-				"url": "https://github.com/zachleat",
-				"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
+				"name": "limeefun",
+				"url": "https://github.com/limeefun",
+				"avatarUrl": "/img/docs-avatars/132744350-RVvlehbiCBbk.png"
 			},
-			"date": "2026-07-01T21:19:13.000Z",
-			"message": "Renamed repo to `docs`",
+			"date": "2026-12-16T14:08:47.000Z",
+			"message": "Reject unparsed values in the date example (#2428)",
 			"via": "git"
 		}
 	],
@@ -38,6 +38,16 @@
 			"name": "987cj",
 			"url": "https://github.com/987cj",
 			"avatarUrl": "/img/docs-avatars/46278456-GkUVSdYJmiUh.png"
+		},
+		{
+			"name": "deining",
+			"url": "https://github.com/deining",
+			"avatarUrl": "/img/docs-avatars/18169566-BW6ZbhTe4D7n.png"
+		},
+		{
+			"name": "limeefun",
+			"url": "https://github.com/limeefun",
+			"avatarUrl": "/img/docs-avatars/132744350-RVvlehbiCBbk.png"
 		}
 	]
 }

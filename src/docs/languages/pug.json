@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "9d2fd3082b31b09c47beadcc193aa2037eb36d3a",
-			"url": "https://github.com/11ty/docs/commit/9d2fd3082b31b09c47beadcc193aa2037eb36d3a",
+			"id": "e9972d2583939c98fc4717c93fd90200444736af",
+			"url": "https://github.com/11ty/docs/commit/e9972d2583939c98fc4717c93fd90200444736af",
 			"author": {
-				"name": "tmcw",
-				"url": "https://github.com/tmcw",
-				"avatarUrl": "/img/docs-avatars/32314-BWvl9mNPWtbN.jpeg"
+				"name": "deining",
+				"url": "https://github.com/deining",
+				"avatarUrl": "/img/docs-avatars/18169566-BW6ZbhTe4D7n.png"
 			},
-			"date": "2026-02-07T22:56:56.000Z",
-			"message": "Template language prose batch",
+			"date": "2026-11-23T17:27:23.000Z",
+			"message": "Various improvements (#2410)",
 			"via": "git"
 		}
 	],
@@ -23,6 +23,11 @@
 			"name": "tmcw",
 			"url": "https://github.com/tmcw",
 			"avatarUrl": "/img/docs-avatars/32314-BWvl9mNPWtbN.jpeg"
+		},
+		{
+			"name": "deining",
+			"url": "https://github.com/deining",
+			"avatarUrl": "/img/docs-avatars/18169566-BW6ZbhTe4D7n.png"
 		}
 	]
 }

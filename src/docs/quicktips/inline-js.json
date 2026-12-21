@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "96d407d85be8faac53b5f6755bf4199f9b9db552",
-			"url": "https://github.com/11ty/docs/commit/96d407d85be8faac53b5f6755bf4199f9b9db552",
+			"id": "2ca686f567c8f9da911819d14dbc94f0d2fc9fbd",
+			"url": "https://github.com/11ty/docs/commit/2ca686f567c8f9da911819d14dbc94f0d2fc9fbd",
 			"author": {
-				"name": "lko3001",
-				"url": "https://github.com/lko3001",
-				"avatarUrl": "/img/docs-avatars/61661685-DBL1WCBCkHI3.jpeg"
+				"name": "zachleat",
+				"url": "https://github.com/zachleat",
+				"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
 			},
-			"date": "2025-10-11T10:26:18.000Z",
-			"message": "Update inline-js.md | Fix jsmin filter example to use correct async syntax",
+			"date": "2026-11-14T22:06:15.000Z",
+			"message": "Simplification to tab snippets",
 			"via": "git"
 		}
 	],

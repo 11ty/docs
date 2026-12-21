@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "da9a5a2ab4adc2ace1cd96de0bcbff2d62400fa6",
-			"url": "https://github.com/11ty/docs/commit/da9a5a2ab4adc2ace1cd96de0bcbff2d62400fa6",
+			"id": "2ca686f567c8f9da911819d14dbc94f0d2fc9fbd",
+			"url": "https://github.com/11ty/docs/commit/2ca686f567c8f9da911819d14dbc94f0d2fc9fbd",
 			"author": {
 				"name": "zachleat",
 				"url": "https://github.com/zachleat",
 				"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
 			},
-			"date": "2026-11-05T14:53:11.000Z",
-			"message": "Warning about computed data in preprocessors",
+			"date": "2026-11-14T22:06:15.000Z",
+			"message": "Simplification to tab snippets",
 			"via": "git"
 		}
 	],

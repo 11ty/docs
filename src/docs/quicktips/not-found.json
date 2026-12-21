@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "e4d7935b30c95911b501c4f922e711790d965fdf",
-			"url": "https://github.com/11ty/docs/commit/e4d7935b30c95911b501c4f922e711790d965fdf",
+			"id": "8856ef5d6d3cbab2c345097a5f46e3e2dce18151",
+			"url": "https://github.com/11ty/docs/commit/8856ef5d6d3cbab2c345097a5f46e3e2dce18151",
 			"author": {
 				"name": "zachleat",
 				"url": "https://github.com/zachleat",
 				"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
 			},
-			"date": "2025-02-05T20:29:58.000Z",
-			"message": "Updates per https://github.com/11ty/eleventy-base-blog/pull/157",
+			"date": "2026-11-13T23:24:02.000Z",
+			"message": "Fix prettier regressions in #1651",
 			"via": "git"
 		}
 	],

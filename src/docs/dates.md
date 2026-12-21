@@ -62,7 +62,7 @@ In the callback, you can return:
 
 ### Custom Date Parsing Example
 
-Here’s an example using IANA time zone codes:
+Here’s an example using IANA time zone codes. Check `isValid` before returning a Luxon `DateTime`: an invalid `DateTime` is still truthy. Returning nothing lets the next callback or Eleventy’s built-in parser handle values this format doesn’t recognize.
 
 {% raw %}
 ```yaml
@@ -80,7 +80,10 @@ import { DateTime } from "luxon";
 export default function($config) {
 	$config.addDateParsing(function(dateValue) {
 		if (typeof dateValue === "string") {
-			return DateTime.fromFormat(dateValue, "yyyy-MM-dd hh:mm:ss z");
+			const parsedDate = DateTime.fromFormat(dateValue, "yyyy-MM-dd hh:mm:ss z");
+			if (parsedDate.isValid) {
+				return parsedDate;
+			}
 		}
 	});
 };

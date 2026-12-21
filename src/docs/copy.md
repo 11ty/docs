@@ -228,6 +228,14 @@ This behavior will revert to `"copy"` in your project automatically if:
   {%- youtubeEmbed "EcId2RVdUFE", "Emulated Passthrough File Copy (Weekly №15)", "443" -%}
 </div>
 
+## Ignore Sources
+
+Each [ignore source](/docs/ignores/#ignore-sources) applies to a different set of features:
+
+{% include "snippets/ignores-passthrough-copy.njk" %}
+
+Read more about passthrough copy and ignores at [Issue #1134](https://github.com/11ty/buildawesome/issues/1134).
+
 ## Passthrough by File Extension {% addedin "0.2.7" %}
 
 Eleventy, by default, searches for any file in the input directory with a file extension listed in your [`templateFormats` configuration](/docs/config/#template-formats). That means if you’ve listed `njk` in your `templateFormats`, we’ll look for any Nunjucks templates (files with the `.njk` file extension).

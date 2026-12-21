@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "9ddeb837018656f06ea4adffe2f5f1a8cbcaae69",
-			"url": "https://github.com/11ty/docs/commit/9ddeb837018656f06ea4adffe2f5f1a8cbcaae69",
+			"id": "b571b24122d7706a4c86e730aa9e4919a2812a03",
+			"url": "https://github.com/11ty/docs/commit/b571b24122d7706a4c86e730aa9e4919a2812a03",
 			"author": {
 				"name": "zachleat",
 				"url": "https://github.com/zachleat",
 				"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
 			},
-			"date": "2025-03-27T16:32:03.000Z",
-			"message": "Current status",
+			"date": "2026-12-03T17:58:54.000Z",
+			"message": "Slight copy adjustment to deprecation warning",
 			"via": "git"
 		}
 	],

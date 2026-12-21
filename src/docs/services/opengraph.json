@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "3d5ee0f7ae34e32c75f01c35e84fcbb3042ac90a",
-			"url": "https://github.com/11ty/docs/commit/3d5ee0f7ae34e32c75f01c35e84fcbb3042ac90a",
+			"id": "3ec048941afdb93dea9b528a4f2cb0a345285e83",
+			"url": "https://github.com/11ty/docs/commit/3ec048941afdb93dea9b528a4f2cb0a345285e83",
 			"author": {
 				"name": "zachleat",
 				"url": "https://github.com/zachleat",
 				"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
 			},
-			"date": "2025-09-08T01:45:15.000Z",
-			"message": "Fix demo urls for image services",
+			"date": "2026-11-12T21:12:54.000Z",
+			"message": "Sidebar nav alignment, logo marquee",
 			"via": "git"
 		}
 	],

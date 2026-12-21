@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "5f90a384fd48e231a71d49450d6ab26409b626fa",
-			"url": "https://github.com/11ty/docs/commit/5f90a384fd48e231a71d49450d6ab26409b626fa",
+			"id": "3ec048941afdb93dea9b528a4f2cb0a345285e83",
+			"url": "https://github.com/11ty/docs/commit/3ec048941afdb93dea9b528a4f2cb0a345285e83",
 			"author": {
 				"name": "zachleat",
 				"url": "https://github.com/zachleat",
 				"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
 			},
-			"date": "2026-10-03T00:59:59.000Z",
-			"message": "Sort non-featured starters by speedlify rank",
+			"date": "2026-11-12T21:12:54.000Z",
+			"message": "Sidebar nav alignment, logo marquee",
 			"via": "git"
 		}
 	],

@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "9cf0948d573047d13ade2d96b68ca9856f3bb09b",
-			"url": "https://github.com/11ty/docs/commit/9cf0948d573047d13ade2d96b68ca9856f3bb09b",
+			"id": "2ca686f567c8f9da911819d14dbc94f0d2fc9fbd",
+			"url": "https://github.com/11ty/docs/commit/2ca686f567c8f9da911819d14dbc94f0d2fc9fbd",
 			"author": {
 				"name": "zachleat",
 				"url": "https://github.com/zachleat",
 				"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
 			},
-			"date": "2025-03-28T18:44:52.000Z",
-			"message": "Sidebar",
+			"date": "2026-11-14T22:06:15.000Z",
+			"message": "Simplification to tab snippets",
 			"via": "git"
 		}
 	],

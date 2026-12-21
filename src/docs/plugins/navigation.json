@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "c7d0dad73ddc9d3ff94d0f019ea5ea9c0316a961",
-			"url": "https://github.com/11ty/docs/commit/c7d0dad73ddc9d3ff94d0f019ea5ea9c0316a961",
+			"id": "2ca686f567c8f9da911819d14dbc94f0d2fc9fbd",
+			"url": "https://github.com/11ty/docs/commit/2ca686f567c8f9da911819d14dbc94f0d2fc9fbd",
 			"author": {
-				"name": "tmcw",
-				"url": "https://github.com/tmcw",
-				"avatarUrl": "/img/docs-avatars/32314-BWvl9mNPWtbN.jpeg"
+				"name": "zachleat",
+				"url": "https://github.com/zachleat",
+				"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
 			},
-			"date": "2026-01-25T16:21:13.000Z",
-			"message": "Merge pull request #1779 from johnhunter/aria-current-option",
+			"date": "2026-11-14T22:06:15.000Z",
+			"message": "Simplification to tab snippets",
 			"via": "git"
 		}
 	],

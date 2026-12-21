@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "f27a2b2fc7f71243e1ad28a8e73034e4a7f5dfb1",
-			"url": "https://github.com/11ty/docs/commit/f27a2b2fc7f71243e1ad28a8e73034e4a7f5dfb1",
+			"id": "e9972d2583939c98fc4717c93fd90200444736af",
+			"url": "https://github.com/11ty/docs/commit/e9972d2583939c98fc4717c93fd90200444736af",
 			"author": {
-				"name": "tmcw",
-				"url": "https://github.com/tmcw",
-				"avatarUrl": "/img/docs-avatars/32314-BWvl9mNPWtbN.jpeg"
+				"name": "deining",
+				"url": "https://github.com/deining",
+				"avatarUrl": "/img/docs-avatars/18169566-BW6ZbhTe4D7n.png"
 			},
-			"date": "2026-01-27T17:52:01.000Z",
-			"message": "Write excerpts for each template language",
+			"date": "2026-11-23T17:27:23.000Z",
+			"message": "Various improvements (#2410)",
 			"via": "git"
 		}
 	],
@@ -28,6 +28,11 @@
 			"name": "tmcw",
 			"url": "https://github.com/tmcw",
 			"avatarUrl": "/img/docs-avatars/32314-BWvl9mNPWtbN.jpeg"
+		},
+		{
+			"name": "deining",
+			"url": "https://github.com/deining",
+			"avatarUrl": "/img/docs-avatars/18169566-BW6ZbhTe4D7n.png"
 		}
 	]
 }

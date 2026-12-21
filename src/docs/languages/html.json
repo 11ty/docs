@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "f27a2b2fc7f71243e1ad28a8e73034e4a7f5dfb1",
-			"url": "https://github.com/11ty/docs/commit/f27a2b2fc7f71243e1ad28a8e73034e4a7f5dfb1",
+			"id": "2ca686f567c8f9da911819d14dbc94f0d2fc9fbd",
+			"url": "https://github.com/11ty/docs/commit/2ca686f567c8f9da911819d14dbc94f0d2fc9fbd",
 			"author": {
-				"name": "tmcw",
-				"url": "https://github.com/tmcw",
-				"avatarUrl": "/img/docs-avatars/32314-BWvl9mNPWtbN.jpeg"
+				"name": "zachleat",
+				"url": "https://github.com/zachleat",
+				"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
 			},
-			"date": "2026-01-27T17:52:01.000Z",
-			"message": "Write excerpts for each template language",
+			"date": "2026-11-14T22:06:15.000Z",
+			"message": "Simplification to tab snippets",
 			"via": "git"
 		}
 	],

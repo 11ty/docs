@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "54c6772639fa30c8bfdea4c640498d3c8e5ef998",
-			"url": "https://github.com/11ty/docs/commit/54c6772639fa30c8bfdea4c640498d3c8e5ef998",
+			"id": "2ca686f567c8f9da911819d14dbc94f0d2fc9fbd",
+			"url": "https://github.com/11ty/docs/commit/2ca686f567c8f9da911819d14dbc94f0d2fc9fbd",
 			"author": {
 				"name": "zachleat",
 				"url": "https://github.com/zachleat",
 				"avatarUrl": "/img/docs-avatars/39355-BYqDKnzPAH8O.png"
 			},
-			"date": "2025-10-16T22:13:27.000Z",
-			"message": "Standardize on `bash` instead of `sh` via https://github.com/11ty/11ty-website/pull/1847#discussion_r2435117307",
+			"date": "2026-11-14T22:06:15.000Z",
+			"message": "Simplification to tab snippets",
 			"via": "git"
 		}
 	],

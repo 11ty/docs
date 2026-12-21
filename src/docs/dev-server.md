@@ -125,6 +125,56 @@ Try out the [`devcert-cli`](https://github.com/davewasmer/devcert-cli) package t
 	{%- youtubeEmbed "ZE5Np95-PeU", "Dev Server CLI (Weekly №14)", "463" -%}
 </div>
 
+### `domDiff` and client-side JavaScript
+
+When you save a template, the dev server updates the page in place instead of doing a full page reload. In-place updates do _not_ re-run `<script>` elements or fire `load` and `DOMContentLoaded` again. [Dev Server #7](https://github.com/11ty/dev-server/issues/7).
+
+{% addedin "4.0.0-alpha.11" %}{% addedin "Dev Server 3.0.0" %} In-place updates only apply the HTML you changed, so changes made by your client-side JavaScript are kept. Saving a layout also updates the page in place.
+
+Disable `domDiff` to use a full page reload instead:
+
+{% set codeContent %}
+
+```js
+export default function(eleventyConfig) {
+	eleventyConfig.setServerOptions({
+		domDiff: false,
+	});
+};
+```
+
+{% endset %}
+{% include "snippets/configDefinition.njk" %}
+
+You still get a full page reload when:
+
+1. You add a `<script>` element or change the contents of one
+2. A passthrough copy file changes (CSS files are updated without reload). With [emulated passthrough copy](/docs/copy/#emulate-passthrough-copy-during-serve) (the default during `--serve`), the dev server reloads the page without running a build.
+3. An [`addWatchTarget`](/docs/watch-serve/#add-your-own-watch-targets) file changes (unless a template declares it with [`addDependencies`](/docs/languages/custom/#registering-dependencies))
+
+If you edit an element that your JavaScript also changes, your edit can overwrite those changes. Add `data-buildawesome-preserve` to that element to leave it (and its children) alone during in-place updates:
+
+```html
+<div data-buildawesome-preserve><!-- client-rendered content --></div>
+```
+
+A preserved element stays on the page until the next full page reload, even after you remove it from the template.
+
+#### Reload events
+
+{% addedin "4.0.0-alpha.11" %}{% addedin "Dev Server 3.0.0" %} Use these events to update your client-side JavaScript after an in-place update:
+
+- `buildawesome:beforereload` fires before an in-place update. Pass a promise to `event.detail.waitUntil()` to delay the update (for at most one second).
+- `buildawesome:reload` fires after each rebuild. `event.detail.changed` is `false` when the rebuild did not change the current page.
+
+```js
+document.addEventListener("buildawesome:reload", (event) => {
+	if(event.detail.changed) {
+		initMyComponents();
+	}
+});
+```
+
 ### Open a Browser on Start
 
 Using the [`tiny-open` npm package](https://www.npmjs.com/package/tiny-open). [Dev Server #28](https://github.com/11ty/dev-server/issues/28).

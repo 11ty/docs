@@ -1,15 +1,15 @@
 {
 	"commits": [
 		{
-			"id": "898dff66280df612904731f2756130e6346f590e",
-			"url": "https://github.com/11ty/docs/commit/898dff66280df612904731f2756130e6346f590e",
+			"id": "e9972d2583939c98fc4717c93fd90200444736af",
+			"url": "https://github.com/11ty/docs/commit/e9972d2583939c98fc4717c93fd90200444736af",
 			"author": {
-				"name": "tmcw",
-				"url": "https://github.com/tmcw",
-				"avatarUrl": "/img/docs-avatars/32314-BWvl9mNPWtbN.jpeg"
+				"name": "deining",
+				"url": "https://github.com/deining",
+				"avatarUrl": "/img/docs-avatars/18169566-BW6ZbhTe4D7n.png"
 			},
-			"date": "2026-01-28T18:10:26.000Z",
-			"message": "Recommend liquid instead of nunjucks",
+			"date": "2026-11-23T17:27:23.000Z",
+			"message": "Various improvements (#2410)",
 			"via": "git"
 		}
 	],
@@ -23,6 +23,11 @@
 			"name": "tmcw",
 			"url": "https://github.com/tmcw",
 			"avatarUrl": "/img/docs-avatars/32314-BWvl9mNPWtbN.jpeg"
+		},
+		{
+			"name": "deining",
+			"url": "https://github.com/deining",
+			"avatarUrl": "/img/docs-avatars/18169566-BW6ZbhTe4D7n.png"
 		}
 	]
 }
