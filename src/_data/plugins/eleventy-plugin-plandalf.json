@@ -1,0 +1,5 @@
+{
+	"npm": "eleventy-plugin-plandalf",
+	"author": "plandalf",
+	"description": "Shortcodes for Plandalf buy buttons, checkouts and deadline timers."
+}
