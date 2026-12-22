@@ -139,6 +139,38 @@ export default async function (data) {
 {% endset %}
 {% include "snippets/esmCjsTabs.njk" %}
 
+## Named Exports
+
+Export `data` and `render` from the same JavaScript template without wrapping them in a class. Use `data` for template-specific values (like front matter) and `render` to return the content. The `render` function receives the template’s [data cascade](/docs/data-cascade/), including your exported values.
+
+For example, save this as `about.11ty.mjs` (ESM):
+
+```js
+export const data = {
+	title: "About",
+	permalink: "/about/",
+};
+
+export function render({ title }) {
+	return `<h1>${title}</h1>`;
+}
+```
+
+Or save this as `about.11ty.cjs` (CommonJS):
+
+```js
+exports.data = {
+	title: "About",
+	permalink: "/about/",
+};
+
+exports.render = function ({ title }) {
+	return `<h1>${title}</h1>`;
+};
+```
+
+Use either version to generate `/about/index.html` with an `<h1>About</h1>` heading.
+
 ## Classes
 
 Eleventy looks for classes that have a `render` method and uses `render` to return the content of the template. `render` methods can be `async`.
