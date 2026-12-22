@@ -31,6 +31,7 @@ There are a few different ways to [shape your configuration file](/docs/config-s
 - Add [JavaScript Template Functions](/docs/languages/javascript/#java-script-template-functions) {% addedin "0.7.0" %}
 - Add custom [Collections](/docs/collections/) and use [Advanced Collection Filtering and Sorting](/docs/collections/#advanced-custom-filtering-and-sorting).
 - Add [Plugins](/docs/plugins/).
+- Change [page URLs without moving output files](/docs/permalinks/#url-transforms).
 
 {% callout %}Is your config file getting big and hard to understand? You can <a href="/docs/quicktips/local-plugin/">create a project-specific plugin</a> to better organize your code.{% endcallout %}
 
