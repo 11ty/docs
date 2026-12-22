@@ -74,6 +74,28 @@ The commands above limit the messages from `debug` to Eleventy specific things w
 
 {% addedin "0.11.0" %} Read more about how to [use `debug` to analyze the performance of your Eleventy build](/docs/debug-performance/).
 
+## Debug JavaScript with the Node.js inspector
+
+Use the inspector to step through JavaScript in your Eleventy configuration, data files, or JavaScript templates. Add a `debugger;` statement where you want to stop, then start Eleventy from your project directory:
+
+```sh
+npx --node-options=--inspect-brk=127.0.0.1:9229 @11ty/eleventy --dryrun
+```
+
+Open `chrome://inspect` in Chrome and choose **inspect** for the Node.js process under **Remote Target**. If the process is not listed, use **Configure…** to add `localhost:9229`. The process pauses before running your code; resume it in DevTools to reach your breakpoint.
+
+If you use Firefox or LibreWolf, you can leave your browser open and attach Node.js's built-in debugger instead. Run this in a second terminal on the same machine:
+
+```sh
+node inspect 127.0.0.1:9229
+```
+
+At the `debug>` prompt, type `cont` to resume execution and reach your breakpoint. After inspecting the paused code, type `cont` again to finish the build, then type `.exit` to disconnect.
+
+Leave `--inspect-brk` out of unattended CI builds: it waits for a debugger before the build begins. For diagnostic logs in CI, use the `DEBUG` environment variable shown above.
+
+`--dryrun` runs the build without writing output files. Keep the inspector bound to your local machine. See the [Node.js debugging guide](https://nodejs.org/en/learn/getting-started/debugging) for other debugger clients.
+
 ## Debug individual variables
 
 {% addedin "0.11.0" %} In addition to using `debug`, you can use the global filter [`log`](/docs/filters/log/) to `console.log` anything from inside a template file.
