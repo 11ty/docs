@@ -178,6 +178,8 @@ Template languages that support [universal filters](/docs/filters/) are supporte
 {% endraw %}
 {% endtabs %}
 
+For sites deployed under a subdirectory on Eleventy 2.0 or newer, add the [HTML Base plugin](/docs/plugins/html-base/) to your Eleventy configuration. It applies your [`pathPrefix`](/docs/config/#deploy-to-a-subdirectory-with-a-path-prefix), including any `--pathprefix` override, to links from `eleventyNavigationToHtml` in the generated HTML. Keep internal navigation URLs unprefixed so the transform adds the prefix once.
+
 ### To Markdown
 
 {% addedin "Navigation 0.3.1" %} This is most useful in `.md` files (preprocessed as Liquid or Nunjucks). It’s highly unlikely you want to output Markdown in a WebC file (but maybe you do, I’m not your parent). You probably want the HTML example above.
