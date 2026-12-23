@@ -76,6 +76,11 @@ classicHosts:
   - name: Tiiny Host
     url: https://tiiny.host
     screenshotSize: medium
+  - name: ArabyHost
+    url: https://arabyhost.com/en/guides/deploy-eleventy-cpanel/
+    iconUrl: https://arabyhost.com/
+    screenshotSize: medium
+    description: cPanel shared hosting. Upload <code>_site/</code> in the File Manager, or have a GitHub Action build the site and upload it with a cPanel API token on every push. The guide and the action work with any cPanel host.
 webides:
   - name: Stackblitz
     url: https://stackblitz.com/
