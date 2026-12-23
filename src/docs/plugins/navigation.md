@@ -375,16 +375,26 @@ The `eleventyNavigationToMarkdown` filter is {% addedin "Navigation 0.3.1" %}.
 {{ collections.all | eleventyNavigation | eleventyNavigationToHtml }}
 ```
 
-```liquid
-{{ collections.all | eleventyNavigationBreadcrumb: "Bats" | eleventyNavigationToHtml }}
-```
-
 ```jinja2 njk
 {{ collections.all | eleventyNavigation | eleventyNavigationToHtml | safe }}
 ```
+{% endraw %}
+{% endtabs %}
 
-```jinja2
-{{ collections.all | eleventyNavigationBreadcrumb("Bats") | eleventyNavigationToHtml | safe }}
+To show breadcrumbs for the current page in a shared layout, pass `eleventyNavigation.key` to `eleventyNavigationBreadcrumb`. Check for the key first to skip pages that aren’t in the navigation.
+
+{% tabs "navcurrentbreadcrumbs", { titles: { liquid: "Liquid", njk: "Nunjucks" }, titleHeading: "Syntax", missing: "js,cjs", flush: false } %}
+{% raw %}
+```liquid liquid
+{% if eleventyNavigation.key %}
+  {{ collections.all | eleventyNavigationBreadcrumb: eleventyNavigation.key | eleventyNavigationToHtml }}
+{% endif %}
+```
+
+```jinja2 njk
+{% if eleventyNavigation.key %}
+  {{ collections.all | eleventyNavigationBreadcrumb(eleventyNavigation.key) | eleventyNavigationToHtml | safe }}
+{% endif %}
 ```
 {% endraw %}
 {% endtabs %}
