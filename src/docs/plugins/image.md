@@ -46,7 +46,7 @@ There are a few different ways to use Eleventy image:
 </div>
 {% endrenderTemplate %}
 
-{% addedin "v3.0.0-alpha.5" %} {% addedin "Image v4.0.1" %}This is the easiest method to configure. Eleventy will transform _any_ `<img>` or `<picture>` tags in HTML files as a post-processing step in your build.
+{% addedin "v3.0.0-alpha.5" %} {% addedin "Image v4.0.1" %}This is the easiest method to configure. Eleventy processes `<img>` and `<picture>` elements in HTML files as a post-processing step in your build.
 
 <br><br>
 
@@ -63,7 +63,7 @@ export default function (eleventyConfig) {
 {% endset %}
 {% include "snippets/configDefinition.njk" %}
 
-That’s it! All `<img>` and `<picture>` elements will be processed for you by Eleventy Image.
+Every `<img>` processed by the HTML Transform needs an `alt` attribute, even inside a `<picture>`. By default, a missing `alt` attribute causes a build error. For decorative images, use `alt=""`.
 
 <div class="youtube-related">
   {%- youtubeEmbed "e0OHgC677ec", "Optimize your Images with Eleventy Image" -%}
@@ -71,8 +71,8 @@ That’s it! All `<img>` and `<picture>` elements will be processed for you by E
 
 #### Resolving image sources <span id="relative-paths"></span>
 
-1. Relative image sources (`<img src="./possum.png">`) will be co-located to your output directory with the template they are used in. If the same source image is used in multiple templates, it will be written to two different output locations!
-2. Absolute image sources (`<img src="/possum.png">`) will be normalized relative to your input/content directory and written to your output directory with the default directory (e.g. `_site/img/`).
+1. Relative image sources (`<img src="./possum.png" alt="A possum with a red balloon">`) will be co-located to your output directory with the template they are used in. If the same source image is used in multiple templates, it will be written to two different output locations!
+2. Absolute image sources (`<img src="/possum.png" alt="A possum with a red balloon">`) will be normalized relative to your input/content directory and written to your output directory with the default directory (e.g. `_site/img/`).
 
 If you explicitly define the [`urlPath` option](#url-path), the `urlPath` is used to determine the output location instead.
 
