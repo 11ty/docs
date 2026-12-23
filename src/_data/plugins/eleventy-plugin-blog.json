@@ -1,0 +1,5 @@
+{
+	"npm": "eleventy-plugin-blog",
+	"author": "sielay",
+	"description": "Adds a blog with no templates to copy: paginated post list, tag and category pages, a year and month archive, and an Atom feed. Drafts stay out of live builds. Works with Eleventy 3 and 4. Companion CLI and local visual editor: npx eleventy-blog."
+}
