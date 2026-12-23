@@ -1,0 +1,7 @@
+{
+	"url": "https://github.com/arabyhost/eleventy-warraq",
+	"name": "Warraq",
+	"description": "An Arabic-first blog with English beside it: right-to-left from one stylesheet, notes in the margin, Gregorian and Hijri dates, no JavaScript.",
+	"author": "arabyhost",
+	"demo": "https://arabyhost.com/demo/warraq/"
+}
