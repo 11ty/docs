@@ -565,6 +565,8 @@ Make any attribute or property dynamic (using JavaScript for the value instead o
 
 ```html
 <img :src="src" :alt="alt" class="avatar-image" />
+<p @text="dynamicProp"></p>
+<!-- outputs <p>hello</p> -->
 ```
 
 - {% addedin "@11ty/webc@0.9.0" %}The `:@` dynamic property prefix was added in WebC v0.9.0.
