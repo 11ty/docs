@@ -76,6 +76,9 @@ classicHosts:
   - name: Tiiny Host
     url: https://tiiny.host
     screenshotSize: medium
+  - name: Tinyworks
+    url: https://tinyworks.io
+    screenshotSize: medium
 webides:
   - name: Stackblitz
     url: https://stackblitz.com/
