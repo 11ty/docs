@@ -90,6 +90,10 @@ cmses:
     url: https://getkirby.com
     screenshotSize: medium
     tags: [API]
+  - name: Pagemancer
+    url: https://pagemancer.com/
+    screenshotSize: medium
+    tags: [Git-based]
 ---
 
 # Using a CMS
