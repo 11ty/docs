@@ -59,7 +59,7 @@ lines!</p>`;
 
 ### Buffer
 
-Some templating libraries return [Buffers](https://nodejs.org/api/buffer.html#buffer_class_method_buffer_from_string_encoding) (e.g. [viperHTML](https://github.com/WebReflection/viperHTML)).
+Some templating libraries return [Buffers](https://nodejs.org/api/buffer.html#static-method-bufferfromstring-encoding) (e.g. [viperHTML](https://github.com/WebReflection/viperHTML)).
 
 {% set codeContent %}
 
